@@ -1,0 +1,3805 @@
+<!doctype html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="बाजीराव पाटील नागरी सहकारी पतसंस्था मर्या., मुंबई - अधिकृत वेबसाईट | Bajirao Patil Nagari Sahakari Pat-Sanstha Maryadit, Mumbai"
+    />
+    <title>
+      बाजीराव पाटील नागरी सहकारी पतसंस्था मर्या., मुंबई | Bajirao Patil Urban
+      Co-op Credit Society
+    </title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts for English & Devanagari (Marathi) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: "#fff8ed",
+                100: "#fef0d6",
+                500: "#e67e22",
+                600: "#d35400",
+                800: "#900c3f",
+                900: "#581845",
+              },
+              navy: {
+                800: "#0f2027",
+                900: "#203a43",
+                950: "#2c5364",
+              },
+              gold: {
+                400: "#f39c12",
+                500: "#d4ac0d",
+                600: "#b7950b",
+              },
+            },
+            fontFamily: {
+              marathi: ["Mukta", "sans-serif"],
+              english: ["Plus Jakarta Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Mukta", "Plus Jakarta Sans", sans-serif;
+        scroll-behavior: smooth;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(12px);
+      }
+      .festive-gradient {
+        background: linear-gradient(
+          135deg,
+          #900c3f 0%,
+          #c70039 50%,
+          #f94144 100%
+        );
+      }
+      .gold-gradient {
+        background: linear-gradient(
+          135deg,
+          #bf953f 0%,
+          #fcf6ba 40%,
+          #b38728 70%,
+          #fbf5b7 100%
+        );
+      }
+      .navy-gradient {
+        background: linear-gradient(
+          135deg,
+          #0f2027 0%,
+          #203a43 50%,
+          #2c5364 100%
+        );
+      }
+      .gold-border {
+        border-image: linear-gradient(to right, #bf953f, #fcf6ba, #b38728) 1;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .site-header {
+        font-family: "Mukta", "Plus Jakarta Sans", sans-serif;
+      }
+      .society-masthead {
+        background: #fff;
+      }
+      .provided-header {
+        position: relative;
+        background: #fff;
+        overflow: hidden;
+        display: grid;
+        align-items: center;
+        grid-template-columns: auto 1fr auto;
+        grid-template-areas: "logo title photo";
+        gap: clamp(6px, 1.6vw, 24px);
+        padding: clamp(5px, 0.8vw, 10px) clamp(8px, 3vw, 48px);
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+      .provided-header .logo-wrap {
+        grid-area: logo;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+      }
+      .provided-header .logo-slot {
+        position: relative;
+        width: clamp(50px, 8vw, 100px);
+        aspect-ratio: 1;
+      }
+      .provided-header .logo {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .provided-header .slot-img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        background: #fff;
+      }
+      .provided-header .est {
+        font-weight: 700;
+        color: #1b2a78;
+        font-size: clamp(7.5px, 1vw, 13px);
+        white-space: nowrap;
+        line-height: 1.2;
+      }
+      .provided-header .title {
+        grid-area: title;
+        text-align: center;
+        min-width: 0;
+      }
+      .provided-header .title h1 {
+        margin: 0;
+        color: #e0262d;
+        font-weight: 800;
+        line-height: 1.05;
+        font-size: clamp(20px, 4.6vw, 60px);
+        letter-spacing: 0.01em;
+      }
+      .provided-header .title .org {
+        margin: 0;
+        color: #1b2a78;
+        font-weight: 800;
+        line-height: 1.15;
+        font-size: clamp(10px, 2vw, 28px);
+      }
+      .provided-header .title .reg {
+        margin: 0.15em 0 0;
+        color: #555a63;
+        font-weight: 500;
+        line-height: 1.25;
+        font-size: clamp(6.5px, 1.05vw, 14px);
+        overflow-wrap: anywhere;
+      }
+      .provided-header .photo {
+        grid-area: photo;
+        position: relative;
+        width: clamp(52px, 8.5vw, 110px);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: #fde8d6;
+        box-shadow:
+          0 0 0 clamp(2px, 0.4vw, 5px) #fde8d6,
+          0 4px 14px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+      }
+      .provided-header .photo svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      .provided-header .photo .slot-img {
+        object-fit: cover;
+        background: #fde8d6;
+      }
+      .provided-header .corner {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: clamp(14px, 2vw, 28px);
+        height: clamp(14px, 2vw, 28px);
+        clip-path: polygon(0 0, 100% 100%, 0 100%);
+      }
+      @media (max-width: 640px) {
+        .provided-header {
+          padding-inline: 8px;
+          gap: 6px;
+        }
+        .provided-header .logo-slot {
+          width: 50px;
+        }
+        .provided-header .photo {
+          width: 52px;
+        }
+      }
+      .main-nav-row {
+        min-height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      .main-nav a {
+        color: #334155;
+        white-space: nowrap;
+        transition: color 0.2s ease;
+      }
+      .main-nav a:hover {
+        color: #d35400;
+      }
+      .main-nav .nav-featured {
+        color: #d35400;
+        font-weight: 800;
+      }
+      .nav-enquire,
+      .mobile-enquire {
+        background: #d35400;
+        color: #fff;
+        font-weight: 800;
+        padding: 0.7rem 1.1rem;
+        border-radius: 0.8rem;
+        box-shadow: 0 5px 12px #0002;
+      }
+      .nav-enquire:hover,
+      .mobile-enquire:hover {
+        background: #900c3f;
+      }
+      .mobile-menu {
+        background: #fff;
+        border-top: 1px solid #e2e8f0;
+        padding: 0.5rem 1rem 1rem;
+      }
+      .mobile-menu a {
+        display: block;
+        padding: 0.75rem 0.25rem;
+        border-bottom: 1px solid #f1f5f9;
+        color: #334155;
+        font-weight: 700;
+      }
+      .mobile-menu .mobile-enquire {
+        color: #fff;
+        text-align: center;
+        border: 0;
+        margin-top: 0.75rem;
+      }
+      @media (min-width: 1024px) and (max-width: 1280px) {
+        .main-nav {
+          gap: 0.75rem;
+          font-size: 0.75rem;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white"
+  >
+    <!-- Top Announcement & Contact Bar -->
+    <div class="bg-navy-900 text-amber-100 text-xs sm:text-sm py-2 px-4">
+      <div
+        class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2"
+      >
+        <div class="flex items-center gap-4 flex-wrap justify-center">
+          <span class="flex items-center gap-1.5 font-medium"
+            ><i class="fa-solid fa-building-columns text-amber-400"></i
+            ><span
+              data-mr="&#2352;&#2332;&#2367;. &#2344;&#2306;.: &#2319;&#2350;.&#2351;&#2370;.&#2319;&#2350;./&#2337;&#2348;&#2381;&#2354;&#2381;&#2351;&#2370;.&#2319;&#2344;./&#2310;&#2352;.&#2319;&#2360;.&#2310;&#2352;./&#2360;&#2368;.&#2310;&#2352;./&#2414;&#2415;&#2415;&#2414;/&#2408;&#2406;&#2406;&#2409;-&#2408;&#2406;&#2406;&#2410;"
+              data-en="Reg No: MUM/WN/RSR/CR/8998/2003-2004"
+              >&#2352;&#2332;&#2367;. &#2344;&#2306;.:
+              &#2319;&#2350;.&#2351;&#2370;.&#2319;&#2350;./&#2337;&#2348;&#2381;&#2354;&#2381;&#2351;&#2370;.&#2319;&#2344;./&#2310;&#2352;.&#2319;&#2360;.&#2310;&#2352;./&#2360;&#2368;.&#2310;&#2352;./&#2414;&#2415;&#2415;&#2414;/&#2408;&#2406;&#2406;&#2409;-&#2408;&#2406;&#2406;&#2410;</span
+            ></span
+          ><span class="hidden lg:inline text-slate-500">|</span
+          ><span class="flex items-center gap-1.5"
+            ><i class="fa-solid fa-phone text-amber-400"></i
+            ><span
+              data-mr="&#2346;&#2381;&#2352;&#2358;&#2366;&#2360;&#2325;&#2368;&#2351; &#2325;&#2366;&#2352;&#2381;&#2351;&#2366;&#2354;&#2351;:"
+              data-en="Admin Office:"
+              >&#2346;&#2381;&#2352;&#2358;&#2366;&#2360;&#2325;&#2368;&#2351;
+              &#2325;&#2366;&#2352;&#2381;&#2351;&#2366;&#2354;&#2351;:</span
+            ><a href="tel:9271204673" class="hover:underline font-semibold"
+              >9271204673</a
+            >
+            /
+            <a href="tel:9271204675" class="hover:underline font-semibold"
+              >9271204675</a
+            ></span
+          >
+        </div>
+        <div class="flex items-center gap-3">
+          <button
+            id="langToggleBtn"
+            onclick="toggleLanguage()"
+            class="bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold px-3 py-1 rounded-full text-xs flex items-center gap-1.5 transition shadow-sm"
+          >
+            <i class="fa-solid fa-globe"></i
+            ><span id="langLabel">English</span></button
+          ><a
+            href="#adminModal"
+            onclick="openModal('adminModal')"
+            class="hover:text-amber-400 text-xs flex items-center gap-1 transition"
+            ><i class="fa-solid fa-user-shield"></i
+            ><span
+              data-mr="&#2325;&#2352;&#2381;&#2350;&#2330;&#2366;&#2352;&#2368; &#2354;&#2377;&#2327;&#2367;&#2344;"
+              data-en="Staff Login"
+              >&#2325;&#2352;&#2381;&#2350;&#2330;&#2366;&#2352;&#2368;
+              &#2354;&#2377;&#2327;&#2367;&#2344;</span
+            ></a
+          >
+        </div>
+      </div>
+    </div>
+    <!-- Society Masthead & Main Navigation -->
+    <header
+      class="site-header sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm"
+    >
+      <div class="provided-header society-masthead">
+        <div class="logo-wrap">
+          <div class="logo-slot">
+            <svg
+              class="logo"
+              viewBox="0 0 200 200"
+              role="img"
+              aria-label="बाजीराव पाटील नागरी सहकारी पतसंस्था मर्यादित – बिना सहकार नाही उद्धार"
+            >
+              <defs>
+                <path id="arc" d="M 30 128 A 72 72 0 0 1 170 128" />
+                <linearGradient id="turb" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffb62e" />
+                  <stop offset="1" stop-color="#f08a12" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M100 4 C108 4 108 14 104 20 C120 30 150 34 168 52 C188 72 192 110 184 134 C196 142 198 158 190 170 C170 178 150 182 138 188 L100 196 L62 188 C50 182 30 178 10 170 C2 158 4 142 16 134 C8 110 12 72 32 52 C50 34 80 30 96 20 C92 14 92 4 100 4Z"
+                fill="#d6141b"
+                stroke="#ffd400"
+                stroke-width="3"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M100 12 C150 38 176 50 178 112 C178 140 170 150 160 156 L40 156 C30 150 22 140 22 112 C24 50 50 38 100 12Z"
+                fill="#fff"
+              />
+              <text
+                font-family="Mukta,'Noto Sans Devanagari',sans-serif"
+                font-weight="800"
+                font-size="13.5"
+                fill="#1b2a78"
+              >
+                <textPath
+                  href="#arc"
+                  startOffset="50%"
+                  text-anchor="middle"
+                  textLength="214"
+                  lengthAdjust="spacingAndGlyphs"
+                >
+                  बाजीराव पाटील नागरी सहकारी पतसंस्था मर्यादित
+                </textPath>
+              </text>
+              <g>
+                <line
+                  x1="70"
+                  y1="70"
+                  x2="92"
+                  y2="125"
+                  stroke="#7a3b16"
+                  stroke-width="3"
+                />
+                <circle cx="69" cy="68" r="3" fill="#e8b100" />
+                <path d="M70 72 L44 80 L40 112 L62 104Z" fill="#fff" />
+                <path d="M70 72 L44 80 L43 90 L67 82Z" fill="#ff8a1f" />
+                <path d="M62 104 L40 112 L41 102 L64 95Z" fill="#138808" />
+                <circle
+                  cx="53"
+                  cy="94"
+                  r="3.5"
+                  fill="none"
+                  stroke="#1b2a78"
+                  stroke-width="1.2"
+                />
+                <line
+                  x1="130"
+                  y1="70"
+                  x2="108"
+                  y2="125"
+                  stroke="#7a3b16"
+                  stroke-width="3"
+                />
+                <circle cx="131" cy="68" r="3" fill="#e8b100" />
+                <path d="M130 72 L160 82 L160 112 L136 104Z" fill="#fff" />
+                <path d="M130 72 L160 82 L160 92 L132 83Z" fill="#ff8a1f" />
+                <path d="M136 104 L160 112 L160 102 L134 95Z" fill="#138808" />
+                <circle
+                  cx="148"
+                  cy="96"
+                  r="3.5"
+                  fill="none"
+                  stroke="#1b2a78"
+                  stroke-width="1.2"
+                />
+              </g>
+              <path
+                d="M72 130 Q74 104 100 102 Q126 104 128 130Z"
+                fill="#f59a1a"
+              />
+              <path d="M88 104 L100 128 L112 104Z" fill="#fff" />
+              <path
+                d="M80 112 L84 130 M120 112 L116 130"
+                stroke="#d6141b"
+                stroke-width="5"
+              />
+              <path
+                d="M86 108 Q100 140 114 108"
+                fill="none"
+                stroke="#e8b100"
+                stroke-width="2"
+                stroke-dasharray="2 1.5"
+              />
+              <circle cx="100" cy="124" r="2.6" fill="#e8b100" />
+              <ellipse cx="100" cy="82" rx="11" ry="14" fill="#f2b787" />
+              <path
+                d="M86 78 Q88 56 100 55 Q112 56 114 78 Q108 68 100 68 Q92 68 86 78Z"
+                fill="url(#turb)"
+              />
+              <ellipse cx="100" cy="50" rx="5" ry="6" fill="#ffb62e" />
+              <path
+                d="M92 90 Q100 86 108 90 Q104 94 100 92 Q96 94 92 90Z"
+                fill="#2b1608"
+              />
+              <path
+                d="M96 76 h2 M102 76 h2"
+                stroke="#2b1608"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+              <path d="M100 68 v5" stroke="#d6141b" stroke-width="1.6" />
+              <path d="M58 118 L88 122 L84 150 L52 146Z" fill="#1d3a8a" />
+              <path d="M142 118 L112 122 L116 150 L148 146Z" fill="#1d3a8a" />
+              <circle cx="82" cy="146" r="2.2" fill="#ffd400" />
+              <circle cx="118" cy="146" r="2.2" fill="#ffd400" />
+              <path
+                d="M74 130 Q90 124 104 128 Q122 130 128 140 Q122 152 104 154 Q86 156 76 148Z"
+                fill="#f2b787"
+                stroke="#c98a5a"
+                stroke-width="1"
+              />
+              <path
+                d="M92 142 q6 -4 12 0 M90 148 q8 -4 16 0"
+                stroke="#c98a5a"
+                stroke-width="1"
+                fill="none"
+              />
+              <rect
+                x="40"
+                y="158"
+                width="120"
+                height="24"
+                rx="12"
+                fill="#ffd400"
+                stroke="#d6141b"
+                stroke-width="3"
+              />
+              <text
+                x="100"
+                y="175.5"
+                text-anchor="middle"
+                font-family="Mukta,'Noto Sans Devanagari',sans-serif"
+                font-weight="800"
+                font-size="12.5"
+                fill="#1b2a78"
+              >
+                ॥ बिना सहकार नाही उद्धार ॥
+              </text>
+            </svg>
+            <img
+              class="slot-img"
+              src="logo.png"
+              alt=""
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="est">स्थापना : २५ जुलै २००३</div>
+        </div>
+        <div class="title">
+          <h1>बाजीराव पाटील</h1>
+          <p class="org">नागरी सहकारी पतसंस्था मर्या., मुंबई</p>
+          <p class="reg">
+            रजि. नं. : एम.यू.एम./डब्ल्यू.एन./आर.एस.आर./सी.आर./८९९८/२००३-२००४
+          </p>
+        </div>
+        <div class="photo" aria-label="संस्थापक चित्र">
+          <svg
+            viewBox="0 0 200 200"
+            role="img"
+            aria-label="Portrait illustration"
+          >
+            <defs>
+              <linearGradient id="pbg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fde3cf" />
+                <stop offset="1" stop-color="#fff6ee" />
+              </linearGradient>
+            </defs>
+            <rect width="200" height="200" fill="url(#pbg)" />
+            <path
+              d="M10 200 Q16 158 70 150 L130 150 Q184 158 190 200Z"
+              fill="#14161c"
+            />
+            <path d="M82 150 L100 186 L118 150Z" fill="#fff" />
+            <rect x="86" y="132" width="28" height="24" rx="8" fill="#c98a5f" />
+            <ellipse cx="100" cy="92" rx="40" ry="48" fill="#d9a074" />
+            <path
+              d="M58 86 Q54 36 100 34 Q146 36 142 86 Q140 62 100 58 Q60 62 58 86Z"
+              fill="#17120f"
+            />
+            <ellipse cx="59" cy="96" rx="5" ry="10" fill="#d9a074" />
+            <ellipse cx="141" cy="96" rx="5" ry="10" fill="#d9a074" />
+            <path
+              d="M72 82 q10 -6 20 -1 M108 81 q10 -5 20 1"
+              stroke="#17120f"
+              stroke-width="3"
+              fill="none"
+              stroke-linecap="round"
+            />
+            <ellipse cx="82" cy="89" rx="5" ry="2.8" fill="#2a1a10" />
+            <ellipse cx="118" cy="89" rx="5" ry="2.8" fill="#2a1a10" />
+            <path
+              d="M100 90 q-3 14 -5 17 q5 3 10 0"
+              stroke="#b9794f"
+              stroke-width="2"
+              fill="none"
+            />
+            <path
+              d="M72 112 Q84 100 100 108 Q116 100 128 112 Q116 122 100 118 Q84 122 72 112Z"
+              fill="#17120f"
+            />
+            <path
+              d="M88 119 Q100 126 112 119 Q100 132 88 119Z"
+              fill="#fff"
+              stroke="#9a5a3a"
+              stroke-width="1"
+            />
+          </svg>
+          <img
+            class="slot-img"
+            src="photo.png"
+            alt=""
+            onerror="this.remove()"
+          />
+        </div>
+        <span class="corner" aria-hidden="true"></span>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="main-nav-row">
+          <nav
+            class="main-nav hidden lg:flex items-center gap-5 font-semibold text-sm text-slate-700"
+            aria-label="Main navigation"
+          >
+            <a
+              href="#home"
+              data-mr="&#2350;&#2369;&#2326;&#2381;&#2351; &#2346;&#2371;&#2359;&#2381;&#2336;"
+              data-en="Home"
+              >&#2350;&#2369;&#2326;&#2381;&#2351;
+              &#2346;&#2371;&#2359;&#2381;&#2336;</a
+            ><a
+              href="#festive"
+              class="nav-featured"
+              data-mr="&#2357;&#2367;&#2358;&#2375;&#2359; &#2351;&#2379;&#2332;&#2344;&#2366; 🔥"
+              data-en="Special Offers 🔥"
+              >&#2357;&#2367;&#2358;&#2375;&#2359;
+              &#2351;&#2379;&#2332;&#2344;&#2366; 🔥</a
+            ><a
+              href="#deposits"
+              data-mr="&#2336;&#2375;&#2357; &#2351;&#2379;&#2332;&#2344;&#2366;"
+              data-en="Deposit Schemes"
+              >&#2336;&#2375;&#2357; &#2351;&#2379;&#2332;&#2344;&#2366;</a
+            ><a
+              href="#loans"
+              data-mr="&#2325;&#2352;&#2381;&#2332; &#2351;&#2379;&#2332;&#2344;&#2366;"
+              data-en="Loans"
+              >&#2325;&#2352;&#2381;&#2332;
+              &#2351;&#2379;&#2332;&#2344;&#2366;</a
+            ><a
+              href="#branches"
+              data-mr="&#2407;&#2407; &#2358;&#2366;&#2326;&#2366;"
+              data-en="11 Branches"
+              >&#2407;&#2407; &#2358;&#2366;&#2326;&#2366;</a
+            ><a
+              href="#leadership"
+              data-mr="&#2360;&#2306;&#2330;&#2366;&#2354;&#2325; &#2350;&#2306;&#2337;&#2355;"
+              data-en="Management"
+              >&#2360;&#2306;&#2330;&#2366;&#2354;&#2325;
+              &#2350;&#2306;&#2337;&#2355;</a
+            ><a
+              href="#calculator"
+              data-mr="&#2325;&#2373;&#2354;&#2381;&#2325;&#2381;&#2351;&#2369;&#2354;&#2375;&#2335;&#2352;"
+              data-en="Calculator"
+              >&#2325;&#2373;&#2354;&#2381;&#2325;&#2381;&#2351;&#2369;&#2354;&#2375;&#2335;&#2352;</a
+            >
+          </nav>
+          <a
+            href="#enquiry"
+            class="nav-enquire hidden lg:inline-flex items-center gap-2"
+            ><i class="fa-solid fa-paper-plane"></i
+            ><span
+              data-mr="&#2360;&#2306;&#2346;&#2352;&#2381;&#2325; &#2360;&#2366;&#2343;&#2366;"
+              data-en="Enquire Now"
+              >&#2360;&#2306;&#2346;&#2352;&#2381;&#2325;
+              &#2360;&#2366;&#2343;&#2366;</span
+            ></a
+          ><button
+            id="mobileMenuBtn"
+            onclick="toggleMobileMenu()"
+            class="lg:hidden p-2 rounded-lg text-navy-900 hover:bg-slate-100 focus:outline-none"
+            aria-label="Open navigation menu"
+          >
+            <i class="fa-solid fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+      <nav
+        id="mobileMenu"
+        class="mobile-menu hidden lg:hidden"
+        aria-label="Mobile navigation"
+      >
+        <a
+          href="#home"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2350;&#2369;&#2326;&#2381;&#2351; &#2346;&#2371;&#2359;&#2381;&#2336;"
+          data-en="Home"
+          >&#2350;&#2369;&#2326;&#2381;&#2351;
+          &#2346;&#2371;&#2359;&#2381;&#2336;</a
+        ><a
+          href="#festive"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2357;&#2367;&#2358;&#2375;&#2359; &#2351;&#2379;&#2332;&#2344;&#2366; 🔥"
+          data-en="Special Offers 🔥"
+          >&#2357;&#2367;&#2358;&#2375;&#2359;
+          &#2351;&#2379;&#2332;&#2344;&#2366; 🔥</a
+        ><a
+          href="#deposits"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2336;&#2375;&#2357; &#2351;&#2379;&#2332;&#2344;&#2366;"
+          data-en="Deposit Schemes"
+          >&#2336;&#2375;&#2357; &#2351;&#2379;&#2332;&#2344;&#2366;</a
+        ><a
+          href="#loans"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2325;&#2352;&#2381;&#2332; &#2351;&#2379;&#2332;&#2344;&#2366;"
+          data-en="Loans"
+          >&#2325;&#2352;&#2381;&#2332; &#2351;&#2379;&#2332;&#2344;&#2366;</a
+        ><a
+          href="#branches"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2407;&#2407; &#2358;&#2366;&#2326;&#2366;"
+          data-en="11 Branches"
+          >&#2407;&#2407; &#2358;&#2366;&#2326;&#2366;</a
+        ><a
+          href="#leadership"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2360;&#2306;&#2330;&#2366;&#2354;&#2325; &#2350;&#2306;&#2337;&#2355;"
+          data-en="Management"
+          >&#2360;&#2306;&#2330;&#2366;&#2354;&#2325;
+          &#2350;&#2306;&#2337;&#2355;</a
+        ><a
+          href="#calculator"
+          onclick="toggleMobileMenu()"
+          data-mr="&#2325;&#2373;&#2354;&#2381;&#2325;&#2381;&#2351;&#2369;&#2354;&#2375;&#2335;&#2352;"
+          data-en="Calculator"
+          >&#2325;&#2373;&#2354;&#2381;&#2325;&#2381;&#2351;&#2369;&#2354;&#2375;&#2335;&#2352;</a
+        ><a
+          href="#enquiry"
+          onclick="toggleMobileMenu()"
+          class="mobile-enquire"
+          data-mr="&#2330;&#2380;&#2325;&#2358;&#2368; / &#2360;&#2306;&#2346;&#2352;&#2381;&#2325;"
+          data-en="Contact / Enquiry"
+          >&#2330;&#2380;&#2325;&#2358;&#2368; /
+          &#2360;&#2306;&#2346;&#2352;&#2381;&#2325;</a
+        >
+      </nav>
+    </header>
+    <!-- Hero Banner & Festive Special Highlight -->
+    <section
+      id="home"
+      class="relative bg-gradient-to-br from-navy-900 via-navy-800 to-brand-900 text-white py-12 md:py-20 overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <!-- Left Hero Content -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div
+              class="inline-flex items-center gap-2 bg-amber-500/20 text-amber-300 border border-amber-500/40 px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold"
+            >
+              <i class="fa-solid fa-award text-amber-400"></i>
+              <span
+                data-mr="२३ वर्षे यशस्वी वाटचाल (२०२५-२०२६)"
+                data-en="23 Years of Glorious Service (2025-2026)"
+                >२३ वर्षे यशस्वी वाटचाल (२०२५-२०२६)</span
+              >
+            </div>
+
+            <h2
+              class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-tight"
+            >
+              <span
+                data-mr="आपल्या आर्थिक प्रगतीचा"
+                data-en="Your Trusted Partner For"
+                >आपल्या आर्थिक प्रगतीचा</span
+              ><br />
+              <span
+                class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-200 to-amber-400"
+                data-mr="विश्वासू सहकारी!"
+                data-en="Financial Growth & Security!"
+                >विश्वासू सहकारी!</span
+              >
+            </h2>
+
+            <p
+              class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed"
+              data-mr="ठेवींवर आकर्षक व उच्च परतावा आणि त्वरित सुलभ कर्ज पुरवठा. आधुनिक तंत्रज्ञानासह पारदर्शक व नम्र ग्राहक सेवा!"
+              data-en="Attractive high-return deposit schemes and fast, flexible loan options. Fully computerized transparent management with courteous service!"
+            >
+              ठेवींवर आकर्षक व उच्च परतावा आणि त्वरित सुलभ कर्ज पुरवठा. आधुनिक
+              तंत्रज्ञानासह पारदर्शक व नम्र ग्राहक सेवा!
+            </p>
+
+            <!-- Quick Feature Badges -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 text-left">
+              <div
+                class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2.5"
+              >
+                <i class="fa-solid fa-gem text-amber-400 text-xl"></i>
+                <div>
+                  <p
+                    class="text-xs text-slate-300"
+                    data-mr="सोनेतारण कर्ज"
+                    data-en="Gold Loan"
+                  >
+                    सोनेतारण कर्ज
+                  </p>
+                  <p class="text-sm font-bold text-amber-300">
+                    1%
+                    <span
+                      class="text-xs"
+                      data-mr="मासिक व्याज"
+                      data-en="Monthly"
+                      >मासिक व्याज</span
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2.5"
+              >
+                <i class="fa-solid fa-percent text-amber-400 text-xl"></i>
+                <div>
+                  <p
+                    class="text-xs text-slate-300"
+                    data-mr="उच्च ठेवी व्याजदर"
+                    data-en="Max Deposit Rate"
+                  >
+                    उच्च ठेवी व्याजदर
+                  </p>
+                  <p class="text-sm font-bold text-amber-300">
+                    10.00%
+                    <span class="text-xs" data-mr="दरमहा" data-en="p.a."
+                      >दरमहा</span
+                    >
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="col-span-2 sm:col-span-1 bg-white/10 backdrop-blur-md p-3 rounded-xl border border-white/10 flex items-center gap-2.5"
+              >
+                <i
+                  class="fa-solid fa-map-location-dot text-amber-400 text-xl"
+                ></i>
+                <div>
+                  <p
+                    class="text-xs text-slate-300"
+                    data-mr="शाखा जाळे"
+                    data-en="Branch Network"
+                  >
+                    शाखा जाळे
+                  </p>
+                  <p
+                    class="text-sm font-bold text-amber-300"
+                    data-mr="११ सुसज्ज शाखा"
+                    data-en="11 Branches"
+                  >
+                    ११ सुसज्ज शाखा
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-3"
+            >
+              <a
+                href="#festive"
+                class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-extrabold px-6 py-3.5 rounded-xl shadow-lg hover:shadow-amber-500/25 transition flex items-center gap-2"
+              >
+                <i class="fa-solid fa-fire text-red-700"></i>
+                <span data-mr="विशेष ठेवी दर पहा" data-en="View Festive Rates"
+                  >विशेष ठेवी दर पहा</span
+                >
+              </a>
+              <a
+                href="#loans"
+                class="bg-white/10 hover:bg-white/20 text-white font-bold px-6 py-3.5 rounded-xl border border-white/20 backdrop-blur-sm transition flex items-center gap-2"
+              >
+                <i class="fa-solid fa-coins"></i>
+                <span data-mr="कर्ज योजना" data-en="Loan Products"
+                  >कर्ज योजना</span
+                >
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Festive Card Widget -->
+          <div class="lg:col-span-5">
+            <div
+              class="relative bg-gradient-to-b from-brand-800 to-brand-900 rounded-3xl p-6 sm:p-8 text-white shadow-2xl border-2 border-amber-400/40 transform hover:-translate-y-1 transition duration-300"
+            >
+              <!-- Decorative Badge -->
+              <div
+                class="absolute -top-4 -right-4 bg-amber-400 text-navy-950 text-xs font-black px-4 py-1.5 rounded-full shadow-lg uppercase tracking-wider flex items-center gap-1"
+              >
+                <i class="fa-solid fa-star"></i>
+                <span data-mr="विशेष ऑफर!" data-en="Special Offer!"
+                  >विशेष ऑफर!</span
+                >
+              </div>
+
+              <div class="text-center space-y-3 border-b border-white/15 pb-5">
+                <span
+                  class="text-amber-300 text-xs font-extrabold tracking-widest uppercase"
+                  data-mr="संस्थेच्या रौप्य महोत्सवाच्या वाटचालीस प्रारंभ..."
+                  data-en="Stepping into Silver Jubilee Year..."
+                  >संस्थेच्या रौप्य महोत्सवाच्या वाटचालीस प्रारंभ...</span
+                >
+                <h3
+                  class="text-2xl sm:text-3xl font-black text-amber-200"
+                  data-mr="जय जवान रौप्य महोत्सव ठेव योजना"
+                  data-en="Jay Jawan Silver Jubilee Scheme"
+                >
+                  जय जवान रौप्य महोत्सव ठेव योजना
+                </h3>
+                <div class="flex justify-center items-baseline gap-2 py-2">
+                  <span class="text-5xl sm:text-6xl font-black text-amber-400"
+                    >9.50%</span
+                  >
+                  <span
+                    class="text-sm font-semibold text-slate-200"
+                    data-mr="द.सा.द.शे. व्याजदर"
+                    data-en="p.a. Interest Rate"
+                    >द.सा.द.शे. व्याजदर</span
+                  >
+                </div>
+                <p
+                  class="text-xs bg-black/30 rounded-lg py-1.5 px-3 inline-block font-bold text-amber-300"
+                  data-mr="कालावधी: ५५५ दिवसांकरिता"
+                  data-en="Tenure: 555 Days"
+                >
+                  कालावधी: ५५५ दिवसांकरिता
+                </p>
+              </div>
+
+              <!-- Second Festive Scheme Quick Highlight -->
+              <div class="mt-5 pt-1 space-y-3">
+                <div
+                  class="flex items-center justify-between bg-white/10 rounded-2xl p-3.5 border border-white/10"
+                >
+                  <div>
+                    <h4
+                      class="font-bold text-sm text-amber-200"
+                      data-mr="दिपललक्ष्मी ठेव योजना (दसऱ्या-दिवाळी निमित्त)"
+                      data-en="Diplakshmi Scheme (Dussehra-Diwali)"
+                    >
+                      दिपललक्ष्मी ठेव योजना (दसऱ्या-दिवाळी निमित्त)
+                    </h4>
+                    <p
+                      class="text-xs text-slate-300"
+                      data-mr="२२२ दिवसांकरिता | २१ ऑक्टोबर ते २० नोव्हेंबर २०२६"
+                      data-en="222 Days | 21 Oct to 20 Nov 2026"
+                    >
+                      २२२ दिवसांकरिता | २१ ऑक्टोबर ते २० नोव्हेंबर २०२६
+                    </p>
+                  </div>
+                  <div class="text-right">
+                    <span class="text-xl font-extrabold text-amber-400"
+                      >8.50%</span
+                    >
+                    <span
+                      class="block text-[10px] text-slate-300"
+                      data-mr="द.सा.द.शे."
+                      data-en="p.a."
+                      >द.सा.द.शे.</span
+                    >
+                  </div>
+                </div>
+
+                <div class="text-center pt-2">
+                  <a
+                    href="#festive"
+                    class="text-xs font-bold text-amber-300 hover:text-white underline inline-flex items-center gap-1"
+                  >
+                    <span
+                      data-mr="सर्व विशेष योजनांचे तपशील पहा"
+                      data-en="View All Special Scheme Details"
+                      >सर्व विशेष योजनांचे तपशील पहा</span
+                    >
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Institutional Stats Banner -->
+    <section class="bg-white border-y border-slate-200 shadow-sm py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div class="space-y-1">
+            <p class="text-3xl sm:text-4xl font-extrabold text-navy-900">11</p>
+            <p
+              class="text-xs sm:text-sm font-semibold text-slate-500"
+              data-mr="सुसज्ज शाखा विस्तार"
+              data-en="Fully Equipped Branches"
+            >
+              सुसज्ज शाखा विस्तार
+            </p>
+          </div>
+          <div class="space-y-1 border-l border-slate-200">
+            <p class="text-3xl sm:text-4xl font-extrabold text-brand-600">
+              10.00%
+            </p>
+            <p
+              class="text-xs sm:text-sm font-semibold text-slate-500"
+              data-mr="कमाल मुदत ठेव व्याजदर"
+              data-en="Max Fixed Deposit Rate"
+            >
+              कमाल मुदत ठेव व्याजदर
+            </p>
+          </div>
+          <div class="space-y-1 border-l border-slate-200">
+            <p class="text-3xl sm:text-4xl font-extrabold text-amber-600">1%</p>
+            <p
+              class="text-xs sm:text-sm font-semibold text-slate-500"
+              data-mr="सोनेतारण कर्ज मासिक दर"
+              data-en="Gold Loan Monthly Rate"
+            >
+              सोनेतारण कर्ज मासिक दर
+            </p>
+          </div>
+          <div class="space-y-1 border-l border-slate-200">
+            <p class="text-3xl sm:text-4xl font-extrabold text-navy-900">
+              100%
+            </p>
+            <p
+              class="text-xs sm:text-sm font-semibold text-slate-500"
+              data-mr="संगणकीकृत पारदर्शक कारभार"
+              data-en="Computerized Transparency"
+            >
+              संगणकीकृत पारदर्शक कारभार
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Festive & Special Deposit Offers Section -->
+    <section id="festive" class="py-16 bg-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span
+            class="text-brand-600 font-extrabold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1 rounded-full border border-brand-200"
+            data-mr="नवीन व खास योजना"
+            data-en="Special & Festive Deposit Schemes"
+            >नवीन व खास योजना</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3"
+            data-mr="दिवाळी व विशेष सणानिमित्त आकर्षक ठेव योजना"
+            data-en="Festive & High Return Deposit Schemes"
+          >
+            दिवाळी व विशेष सणानिमित्त आकर्षक ठेव योजना
+          </h2>
+          <p
+            class="text-slate-600 mt-2 text-sm sm:text-base"
+            data-mr="खास लोकाग्रहास्तव व सभासदांच्या वाढत्या मागणीनुसार मर्यादित कालावधीसाठी लागू करण्यात आलेल्या अत्यंत फायदेशीर ठेव योजना."
+            data-en="High-yielding limited-period deposit options specially crafted for maximum returns."
+          >
+            खास लोकाग्रहास्तव व सभासदांच्या वाढत्या मागणीनुसार मर्यादित
+            कालावधीसाठी लागू करण्यात आलेल्या अत्यंत फायदेशीर ठेव योजना.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Festive Scheme 1: Diplakshmi -->
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-lg border border-red-200 hover:shadow-2xl transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="bg-gradient-to-r from-red-700 to-red-600 text-white p-6 text-center relative"
+              >
+                <span
+                  class="absolute top-3 right-3 bg-amber-400 text-red-950 font-black text-[10px] px-2.5 py-1 rounded-full uppercase"
+                  data-mr="दसरा-दिपावली"
+                  data-en="Festive"
+                  >दसरा-दिपावली</span
+                >
+                <h3
+                  class="text-2xl font-black text-amber-200"
+                  data-mr="दिपललक्ष्मी ठेव योजना"
+                  data-en="Diplakshmi Deposit Scheme"
+                >
+                  दिपललक्ष्मी ठेव योजना
+                </h3>
+                <p
+                  class="text-xs text-red-100 mt-1"
+                  data-mr="दिपावली निमित्त खास भेट!"
+                  data-en="Special Dussehra & Diwali Offer"
+                >
+                  दिपावली निमित्त खास भेट!
+                </p>
+              </div>
+
+              <div class="p-6 text-center space-y-4">
+                <div class="bg-red-50 rounded-2xl p-4 border border-red-100">
+                  <p
+                    class="text-xs text-slate-500 font-semibold"
+                    data-mr="कालावधी"
+                    data-en="Tenure"
+                  >
+                    कालावधी
+                  </p>
+                  <p
+                    class="text-xl font-bold text-navy-900"
+                    data-mr="२२२ दिवसांकरिता"
+                    data-en="For 222 Days"
+                  >
+                    २२२ दिवसांकरिता
+                  </p>
+                </div>
+
+                <div>
+                  <p
+                    class="text-xs text-slate-500 font-semibold"
+                    data-mr="व्याजदर (द.सा.द.शे.)"
+                    data-en="Interest Rate (p.a.)"
+                  >
+                    व्याजदर (द.सा.द.शे.)
+                  </p>
+                  <p class="text-5xl font-black text-red-600 my-1">8.50%</p>
+                </div>
+
+                <div
+                  class="text-xs bg-slate-100 text-slate-600 py-2 px-3 rounded-xl font-medium"
+                >
+                  <i
+                    class="fa-regular fa-calendar-days text-brand-600 mr-1"
+                  ></i>
+                  <span
+                    data-mr="योजना कालावधी: २१ ऑक्टोबर २०२६ ते २० नोव्हेंबर २०२६"
+                    data-en="Offer Period: 21 Oct 2026 to 20 Nov 2026"
+                    >योजना कालावधी: २१ ऑक्टोबर २०२६ ते २० नोव्हेंबर २०२६</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 pt-0">
+              <a
+                href="#enquiry"
+                onclick="preselectTopic('दिपललक्ष्मी ठेव योजना')"
+                class="w-full bg-red-600 hover:bg-red-700 text-white font-bold py-3 rounded-xl transition text-center block shadow-md text-sm"
+                data-mr="या योजनेत गुंतवणूक करा"
+                data-en="Invest in This Scheme"
+                >या योजनेत गुंतवणूक करा</a
+              >
+            </div>
+          </div>
+
+          <!-- Festive Scheme 2: Jay Jawan Silver Jubilee -->
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-xl border-2 border-amber-400 hover:shadow-2xl transition duration-300 flex flex-col justify-between relative transform md:-translate-y-2"
+          >
+            <div
+              class="absolute top-0 right-0 left-0 bg-amber-400 text-navy-950 text-center text-xs font-black py-1 uppercase tracking-wider"
+            >
+              <span
+                data-mr="★ सर्वाधिक पसंतीची योजना ★"
+                data-en="★ Most Popular Scheme ★"
+                >★ सर्वाधिक पसंतीची योजना ★</span
+              >
+            </div>
+            <div>
+              <div
+                class="bg-gradient-to-r from-navy-900 to-navy-800 text-white p-6 text-center pt-8"
+              >
+                <h3
+                  class="text-2xl font-black text-amber-400"
+                  data-mr="जय जवान रौप्य महोत्सव ठेव योजना"
+                  data-en="Jay Jawan Silver Jubilee Scheme"
+                >
+                  जय जवान रौप्य महोत्सव ठेव योजना
+                </h3>
+                <p
+                  class="text-xs text-slate-300 mt-1"
+                  data-mr="२३ व्या वर्षात पदार्पणाच्या निमित्ताने"
+                  data-en="On the occasion of Silver Jubilee Journey"
+                >
+                  २३ व्या वर्षात पदार्पणाच्या निमित्ताने
+                </p>
+              </div>
+
+              <div class="p-6 text-center space-y-4">
+                <div
+                  class="bg-amber-50 rounded-2xl p-4 border border-amber-200"
+                >
+                  <p
+                    class="text-xs text-slate-500 font-semibold"
+                    data-mr="कालावधी"
+                    data-en="Tenure"
+                  >
+                    कालावधी
+                  </p>
+                  <p
+                    class="text-xl font-bold text-navy-900"
+                    data-mr="५५५ दिवसांकरिता"
+                    data-en="For 555 Days"
+                  >
+                    ५५५ दिवसांकरिता
+                  </p>
+                </div>
+
+                <div>
+                  <p
+                    class="text-xs text-slate-500 font-semibold"
+                    data-mr="द.सा.द.शे. व्याजदर"
+                    data-en="Interest Rate (p.a.)"
+                  >
+                    द.सा.द.शे. व्याजदर
+                  </p>
+                  <p class="text-5xl font-black text-amber-600 my-1">9.50%</p>
+                </div>
+
+                <div
+                  class="text-xs bg-slate-100 text-slate-600 py-2 px-3 rounded-xl font-medium"
+                >
+                  <i class="fa-solid fa-shield-halved text-amber-600 mr-1"></i>
+                  <span
+                    data-mr="सुरक्षित ठेव + सर्वोच्च परतावा"
+                    data-en="Guaranteed High Security & Yield"
+                    >सुरक्षित ठेव + सर्वोच्च परतावा</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 pt-0">
+              <a
+                href="#enquiry"
+                onclick="preselectTopic('जय जवान रौप्य महोत्सव ठेव')"
+                class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-extrabold py-3 rounded-xl transition text-center block shadow-lg text-sm"
+                data-mr="आत्ताच ठेव ठेवा"
+                data-en="Open Deposit Now"
+                >आत्ताच ठेव ठेवा</a
+              >
+            </div>
+          </div>
+
+          <!-- Festive Scheme 3: Monthly Deposit Scheme -->
+          <div
+            class="bg-white rounded-3xl overflow-hidden shadow-lg border border-amber-200 hover:shadow-2xl transition duration-300 flex flex-col justify-between"
+          >
+            <div>
+              <div
+                class="bg-gradient-to-r from-slate-800 to-navy-900 text-white p-6 text-center"
+              >
+                <h3
+                  class="text-2xl font-black text-amber-300"
+                  data-mr="खास लोक आग्रहास्तव मासिक ठेव"
+                  data-en="Special Monthly Deposit Scheme"
+                >
+                  खास लोक आग्रहास्तव मासिक ठेव
+                </h3>
+                <p
+                  class="text-xs text-slate-300 mt-1"
+                  data-mr="जेष्ठ नागरिक, विधवा व अपंगाकरिता विशेष सवलत"
+                  data-en="Special Privilege for Seniors, Widows & Differently Abled"
+                >
+                  जेष्ठ नागरिक, विधवा व अपंगाकरिता विशेष सवलत
+                </p>
+              </div>
+
+              <div class="p-6 text-center space-y-3">
+                <div
+                  class="bg-slate-50 rounded-2xl p-3 border border-slate-200"
+                >
+                  <p
+                    class="text-xs text-slate-500 font-semibold"
+                    data-mr="कालावधी"
+                    data-en="Tenure"
+                  >
+                    कालावधी
+                  </p>
+                  <p
+                    class="text-lg font-bold text-navy-900"
+                    data-mr="३६ महिन्यांकरिता (३ वर्षे)"
+                    data-en="36 Months (3 Years)"
+                  >
+                    ३६ महिन्यांकरिता (३ वर्षे)
+                  </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2 text-left">
+                  <div
+                    class="bg-amber-50/60 p-3 rounded-xl border border-amber-100 text-center"
+                  >
+                    <p
+                      class="text-[11px] text-slate-600 font-medium"
+                      data-mr="सर्वसाधारण दर"
+                      data-en="General Rate"
+                    >
+                      सर्वसाधारण दर
+                    </p>
+                    <p class="text-2xl font-black text-brand-600">9.00%</p>
+                  </div>
+                  <div
+                    class="bg-emerald-50 p-3 rounded-xl border border-emerald-100 text-center"
+                  >
+                    <p
+                      class="text-[11px] text-emerald-800 font-bold"
+                      data-mr="जेष्ठ नागरिक/अपंग"
+                      data-en="Seniors / Widows"
+                    >
+                      जेष्ठ नागरिक/अपंग
+                    </p>
+                    <p class="text-2xl font-black text-emerald-600">9.50%</p>
+                  </div>
+                </div>
+
+                <div
+                  class="text-xs bg-slate-100 text-slate-600 py-2 px-3 rounded-xl font-medium"
+                >
+                  <i
+                    class="fa-regular fa-calendar-days text-brand-600 mr-1"
+                  ></i>
+                  <span
+                    data-mr="मुदत: २१ ऑक्टोबर २०२६ ते ३१ डिसेंबर २०२६"
+                    data-en="Validity: 21 Oct 2026 to 31 Dec 2026"
+                    >मुदत: २१ ऑक्टोबर २०२६ ते ३१ डिसेंबर २०२६</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 pt-0">
+              <a
+                href="#enquiry"
+                onclick="preselectTopic('मासिक ठेव योजना')"
+                class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3 rounded-xl transition text-center block shadow-md text-sm"
+                data-mr="मासिक व्याज योजना निवडा"
+                data-en="Choose Monthly Income Scheme"
+                >मासिक व्याज योजना निवडा</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Standard Deposit Schemes & Rate Cards -->
+    <section id="deposits" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span
+            class="text-navy-900 font-extrabold text-xs uppercase tracking-widest bg-slate-100 px-3 py-1 rounded-full"
+            data-mr="नियमित ठेवी"
+            data-en="Standard Deposit Plans"
+            >नियमित ठेवी</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3"
+            data-mr="आकर्षक मुदत ठेव व नियमित योजना व्याजदर"
+            data-en="Fixed & Savings Deposit Interest Rates"
+          >
+            आकर्षक मुदत ठेव व नियमित योजना व्याजदर
+          </h2>
+          <p
+            class="text-slate-600 mt-2 text-sm sm:text-base"
+            data-mr="आपल्या गरजेनुसार अल्प मुदत व दीर्घ मुदतीसाठी सर्वाधिक व्याजदर देणाऱ्या योजना."
+            data-en="Tailored deposit options providing safety and steady financial growth for every requirement."
+          >
+            आपल्या गरजेनुसार अल्प मुदत व दीर्घ मुदतीसाठी सर्वाधिक व्याजदर
+            देणाऱ्या योजना.
+          </p>
+        </div>
+
+        <!-- FD Interest Rate Table & Quick Cards -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Fixed Deposit Rate Table -->
+          <div
+            class="lg:col-span-6 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm"
+          >
+            <div class="flex items-center justify-between mb-4">
+              <h3
+                class="text-xl font-extrabold text-navy-900 flex items-center gap-2"
+              >
+                <i class="fa-solid fa-table-list text-brand-600"></i>
+                <span
+                  data-mr="मुदत ठेव व्याजदर कोष्टक"
+                  data-en="Fixed Deposit Rate Chart"
+                  >मुदत ठेव व्याजदर कोष्टक</span
+                >
+              </h3>
+              <span
+                class="text-xs font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-md"
+                data-mr="आकर्षक परतावा"
+                data-en="Best Yield"
+                >आकर्षक परतावा</span
+              >
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr
+                    class="border-b-2 border-slate-300 text-slate-600 uppercase text-xs"
+                  >
+                    <th
+                      class="py-3 px-3"
+                      data-mr="ठेवीचा कालावधी"
+                      data-en="Deposit Tenure"
+                    >
+                      ठेवीचा कालावधी
+                    </th>
+                    <th
+                      class="py-3 px-3 text-right"
+                      data-mr="व्याजदर (द.सा.द.शे.)"
+                      data-en="Interest Rate (p.a.)"
+                    >
+                      व्याजदर (द.सा.द.शे.)
+                    </th>
+                  </tr>
+                </thead>
+                <tbody
+                  class="divide-y divide-slate-200 font-semibold text-slate-800"
+                >
+                  <tr class="hover:bg-amber-50/50 transition">
+                    <td
+                      class="py-3 px-3"
+                      data-mr="१) ४६ दिवस ते ९१ दिवस"
+                      data-en="1) 46 Days to 91 Days"
+                    >
+                      १) ४६ दिवस ते ९१ दिवस
+                    </td>
+                    <td class="py-3 px-3 text-right text-brand-600 font-bold">
+                      4.00%
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-amber-50/50 transition">
+                    <td
+                      class="py-3 px-3"
+                      data-mr="२) ९२ दिवस ते १ वर्ष"
+                      data-en="2) 92 Days to 1 Year"
+                    >
+                      २) ९२ दिवस ते १ वर्ष
+                    </td>
+                    <td class="py-3 px-3 text-right text-brand-600 font-bold">
+                      7.00%
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-amber-50/50 transition">
+                    <td
+                      class="py-3 px-3"
+                      data-mr="३) १ वर्ष ते २ वर्ष"
+                      data-en="3) 1 Year to 2 Years"
+                    >
+                      ३) १ वर्ष ते २ वर्ष
+                    </td>
+                    <td class="py-3 px-3 text-right text-brand-600 font-bold">
+                      8.00%
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-amber-50/50 transition">
+                    <td
+                      class="py-3 px-3"
+                      data-mr="४) २ वर्ष ते ३ वर्ष"
+                      data-en="4) 2 Years to 3 Years"
+                    >
+                      ४) २ वर्ष ते ३ वर्ष
+                    </td>
+                    <td class="py-3 px-3 text-right text-brand-600 font-bold">
+                      9.00%
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-amber-50/50 transition bg-amber-50/70">
+                    <td
+                      class="py-3 px-3 font-bold text-navy-900"
+                      data-mr="५) ३ वर्ष ते ५ वर्ष (सर्वोच्च दर)"
+                      data-en="5) 3 Years to 5 Years (Max)"
+                    >
+                      ५) ३ वर्ष ते ५ वर्ष (सर्वोच्च दर)
+                    </td>
+                    <td
+                      class="py-3 px-3 text-right text-emerald-600 font-extrabold text-lg"
+                    >
+                      10.00%
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div
+              class="mt-4 p-3 bg-amber-100/60 rounded-xl text-xs text-amber-900 flex items-start gap-2"
+            >
+              <i class="fa-solid fa-circle-info text-amber-600 mt-0.5"></i>
+              <span
+                data-mr="दैनंदिन ठेव योजना: तीन महिन्यांनंतर विनाकपात ठेव परत मिळण्याची सोय उपलब्ध."
+                data-en="Daily Deposit Scheme: Penalty-free withdrawal facility available after 3 months."
+              >
+                दैनंदिन ठेव योजना: तीन महिन्यांनंतर विनाकपात ठेव परत मिळण्याची
+                सोय उपलब्ध.
+              </span>
+            </div>
+          </div>
+
+          <!-- Right: Special Purpose Deposit Cards -->
+          <div class="lg:col-span-6 space-y-4">
+            <!-- Double Deposit Scheme -->
+            <div
+              class="bg-gradient-to-r from-amber-500 to-amber-600 text-navy-950 p-6 rounded-3xl shadow-md flex items-center justify-between"
+            >
+              <div>
+                <span
+                  class="text-xs font-black uppercase tracking-wider bg-navy-900 text-amber-300 px-2.5 py-0.5 rounded-full"
+                  data-mr="दामदुप्पट योजना"
+                  data-en="Double Deposit"
+                  >दामदुप्पट योजना</span
+                >
+                <h4
+                  class="text-2xl font-black mt-2"
+                  data-mr="दामदुप्पट ठेव योजना"
+                  data-en="Double Money Scheme"
+                >
+                  दामदुप्पट ठेव योजना
+                </h4>
+                <p
+                  class="text-xs font-bold text-navy-900/80 mt-1"
+                  data-mr="आपली रक्कम दुप्पट करा निश्चित मुदतीत!"
+                  data-en="Double your invested capital safely"
+                >
+                  आपली रक्कम दुप्पट करा निश्चित मुदतीत!
+                </p>
+              </div>
+              <div class="text-right">
+                <span class="text-3xl font-black block">८ वर्ष</span>
+                <span
+                  class="text-xs font-bold"
+                  data-mr="(९६ महिने)"
+                  data-en="(96 Months)"
+                  >(९६ महिने)</span
+                >
+              </div>
+            </div>
+
+            <!-- Pension Deposit Scheme -->
+            <div
+              class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition"
+            >
+              <div class="flex items-center justify-between mb-3">
+                <h4
+                  class="text-lg font-bold text-navy-900 flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-hand-holding-heart text-brand-600"></i>
+                  <span
+                    data-mr="पेन्शन ठेव योजना"
+                    data-en="Pension Deposit Scheme"
+                    >पेन्शन ठेव योजना</span
+                  >
+                </h4>
+                <span
+                  class="text-xs bg-emerald-100 text-emerald-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="दरमहा उत्पन्न"
+                  data-en="Monthly Income"
+                  >दरमहा उत्पन्न</span
+                >
+              </div>
+              <p
+                class="text-xs text-slate-500 mb-3"
+                data-mr="एकरकमी ठेव ठेवा आणि दरमहा निश्चित पेन्शन स्वरूपात उत्पन्न मिळवा."
+                data-en="Invest lump-sum and enjoy fixed monthly pension income."
+              >
+                एकरकमी ठेव ठेवा आणि दरमहा निश्चित पेन्शन स्वरूपात उत्पन्न मिळवा.
+              </p>
+              <div class="grid grid-cols-2 gap-3 text-center text-xs font-bold">
+                <div
+                  class="bg-slate-50 p-2.5 rounded-xl border border-slate-200"
+                >
+                  <p
+                    class="text-slate-500"
+                    data-mr="ठेव ₹१,५०,०00/-"
+                    data-en="Deposit ₹1,50,000"
+                  >
+                    ठेव ₹१,५०,०00/-
+                  </p>
+                  <p
+                    class="text-base text-brand-600 font-extrabold mt-0.5"
+                    data-mr="₹१,२०० / महिना"
+                    data-en="₹1,200 / Month"
+                  >
+                    ₹१,२०० / महिना
+                  </p>
+                </div>
+                <div
+                  class="bg-slate-50 p-2.5 rounded-xl border border-slate-200"
+                >
+                  <p
+                    class="text-slate-500"
+                    data-mr="ठेव ₹१,००,०००/-"
+                    data-en="Deposit ₹1,00,000"
+                  >
+                    ठेव ₹१,००,०००/-
+                  </p>
+                  <p
+                    class="text-base text-brand-600 font-extrabold mt-0.5"
+                    data-mr="₹८०० / महिना"
+                    data-en="₹800 / Month"
+                  >
+                    ₹८०० / महिना
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Lakhpati Deposit Scheme -->
+            <div
+              class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm hover:shadow-md transition"
+            >
+              <div class="flex items-center justify-between mb-2">
+                <h4
+                  class="text-lg font-bold text-navy-900 flex items-center gap-2"
+                >
+                  <i class="fa-solid fa-sack-dollar text-amber-500"></i>
+                  <span
+                    data-mr="लखपती ठेव योजना"
+                    data-en="Lakhpati Deposit Scheme"
+                    >लखपती ठेव योजना</span
+                  >
+                </h4>
+                <span
+                  class="text-xs bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="१ लाख मिळवा"
+                  data-en="Get ₹1 Lakh"
+                  >१ लाख मिळवा</span
+                >
+              </div>
+              <p
+                class="text-xs text-slate-500 mb-3"
+                data-mr="दरमहा सोयीची बचत करून निश्चित १ लाख रुपये मिळवा!"
+                data-en="Save monthly systematically and achieve your ₹1 Lakh goal!"
+              >
+                दरमहा सोयीची बचत करून निश्चित १ लाख रुपये मिळवा!
+              </p>
+              <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                <div
+                  class="bg-amber-50/60 p-2 rounded-xl border border-amber-200"
+                >
+                  <p
+                    class="font-bold text-navy-900"
+                    data-mr="₹७,९०० / महिना"
+                    data-en="₹7,900 / mo"
+                  >
+                    ₹७,९०० / महिना
+                  </p>
+                  <p
+                    class="text-[11px] text-slate-500"
+                    data-mr="मुदत: १२ महिने"
+                    data-en="Tenure: 12 Mos"
+                  >
+                    मुदत: १२ महिने
+                  </p>
+                </div>
+                <div
+                  class="bg-amber-50/60 p-2 rounded-xl border border-amber-200"
+                >
+                  <p
+                    class="font-bold text-navy-900"
+                    data-mr="₹३,८०० / महिना"
+                    data-en="₹3,800 / mo"
+                  >
+                    ₹३,८०० / महिना
+                  </p>
+                  <p
+                    class="text-[11px] text-slate-500"
+                    data-mr="मुदत: २४ महिने"
+                    data-en="Tenure: 24 Mos"
+                  >
+                    मुदत: २४ महिने
+                  </p>
+                </div>
+                <div
+                  class="bg-amber-50/60 p-2 rounded-xl border border-amber-200"
+                >
+                  <p
+                    class="font-bold text-navy-900"
+                    data-mr="₹२,४०० / महिना"
+                    data-en="₹2,400 / mo"
+                  >
+                    ₹२,४०० / महिना
+                  </p>
+                  <p
+                    class="text-[11px] text-slate-500"
+                    data-mr="मुदत: ३६ महिने"
+                    data-en="Tenure: 36 Mos"
+                  >
+                    मुदत: ३६ महिने
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Child Development & Recurring Deposit Table Section -->
+        <div
+          class="mt-12 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm"
+        >
+          <div
+            class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6"
+          >
+            <div>
+              <span
+                class="text-xs font-bold text-brand-600 uppercase tracking-wider"
+                data-mr="मुलांच्या उज्वल भविष्यासाठी"
+                data-en="For Child's Bright Future"
+                >मुलांच्या उज्वल भविष्यासाठी</span
+              >
+              <h3
+                class="text-2xl font-extrabold text-navy-900"
+                data-mr="आवर्त ठेव व बालविकास ठेव योजना (५ वर्षे कालावधी)"
+                data-en="Recurring & Child Development Deposit Scheme (5 Years)"
+              >
+                आवर्त ठेव व बालविकास ठेव योजना (५ वर्षे कालावधी)
+              </h3>
+            </div>
+            <a
+              href="#enquiry"
+              onclick="preselectTopic('बालविकास / आवर्त ठेव')"
+              class="bg-brand-600 hover:bg-brand-800 text-white font-bold text-xs px-4 py-2.5 rounded-xl transition text-center self-start md:self-auto"
+              data-mr="बालविकास ठेव सुरु करा"
+              data-en="Start Child Scheme"
+            >
+              बालविकास ठेव सुरु करा
+            </a>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-navy-900 text-white">
+                  <th
+                    class="py-3 px-4 rounded-l-xl"
+                    data-mr="दरमहा भरावयाची रक्कम"
+                    data-en="Monthly Installment"
+                  >
+                    दरमहा भरावयाची रक्कम
+                  </th>
+                  <th class="py-3 px-4" data-mr="कालावधी" data-en="Tenure">
+                    कालावधी
+                  </th>
+                  <th
+                    class="py-3 px-4"
+                    data-mr="एकूण जमा रक्कम"
+                    data-en="Total Deposited"
+                  >
+                    एकूण जमा रक्कम
+                  </th>
+                  <th
+                    class="py-3 px-4 rounded-r-xl text-right"
+                    data-mr="मुदतीनंतर मिळणारी रक्कम"
+                    data-en="Maturity Amount"
+                  >
+                    मुदतीनंतर मिळणारी रक्कम
+                  </th>
+                </tr>
+              </thead>
+              <tbody
+                class="divide-y divide-slate-200 font-semibold text-slate-800"
+              >
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-bold text-brand-600">₹ ६५०/-</td>
+                  <td class="py-3 px-4" data-mr="५ वर्षे" data-en="5 Years">
+                    ५ वर्षे
+                  </td>
+                  <td class="py-3 px-4">₹ ३९,०००/-</td>
+                  <td
+                    class="py-3 px-4 text-right font-extrabold text-emerald-600"
+                  >
+                    ₹ ५०,०००/-
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-bold text-brand-600">₹ १,३००/-</td>
+                  <td class="py-3 px-4" data-mr="५ वर्षे" data-en="5 Years">
+                    ५ वर्षे
+                  </td>
+                  <td class="py-3 px-4">₹ ७८,०००/-</td>
+                  <td
+                    class="py-3 px-4 text-right font-extrabold text-emerald-600"
+                  >
+                    ₹ १,००,०००/-
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-bold text-brand-600">₹ २,६००/-</td>
+                  <td class="py-3 px-4" data-mr="५ वर्षे" data-en="5 Years">
+                    ५ वर्षे
+                  </td>
+                  <td class="py-3 px-4">₹ १,५६,०००/-</td>
+                  <td
+                    class="py-3 px-4 text-right font-extrabold text-emerald-600"
+                  >
+                    ₹ २,००,०००/-
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="py-3 px-4 font-bold text-brand-600">₹ ६,५००/-</td>
+                  <td class="py-3 px-4" data-mr="५ वर्षे" data-en="5 Years">
+                    ५ वर्षे
+                  </td>
+                  <td class="py-3 px-4">₹ ३,९०,०००/-</td>
+                  <td
+                    class="py-3 px-4 text-right font-extrabold text-emerald-600"
+                  >
+                    ₹ ५,००,०००/-
+                  </td>
+                </tr>
+                <tr class="hover:bg-slate-50 bg-amber-50/50">
+                  <td class="py-3 px-4 font-extrabold text-navy-900">
+                    ₹ १३,०००/-
+                  </td>
+                  <td class="py-3 px-4" data-mr="५ वर्षे" data-en="5 Years">
+                    ५ वर्षे
+                  </td>
+                  <td class="py-3 px-4 font-bold">₹ ७,८०,०००/-</td>
+                  <td
+                    class="py-3 px-4 text-right font-black text-amber-600 text-base"
+                  >
+                    ₹ १०,००,०००/-
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Loan Products Section -->
+    <section id="loans" class="py-16 bg-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span
+            class="text-brand-600 font-extrabold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1 rounded-full border border-brand-200"
+            data-mr="कर्ज सुविधा"
+            data-en="Loan Facilities"
+            >कर्ज सुविधा</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3"
+            data-mr="आपल्या सर्व गरजांसाठी त्वरित व सुलभ कर्ज पुरवठा"
+            data-en="Fast & Hassel-Free Loans For All Needs"
+          >
+            आपल्या सर्व गरजांसाठी त्वरित व सुलभ कर्ज पुरवठा
+          </h2>
+          <p
+            class="text-slate-600 mt-2 text-sm sm:text-base"
+            data-mr="कमित कमी कागदपत्रे व कमीत कमी व्याजदरात कर्ज वाटप."
+            data-en="Minimal documentation, competitive interest rates, and quick approval."
+          >
+            कमित कमी कागदपत्रे व कमीत कमी व्याजदरात कर्ज वाटप.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Gold Loan Card -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-amber-200 shadow-md hover:shadow-xl transition duration-300 relative overflow-hidden group"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl font-black mb-4 group-hover:scale-110 transition"
+            >
+              <i class="fa-solid fa-coins"></i>
+            </div>
+            <span
+              class="bg-red-100 text-red-700 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase"
+              data-mr="विशेष आकर्षण"
+              data-en="Special Highlight"
+              >विशेष आकर्षण</span
+            >
+            <h3
+              class="text-xl font-bold text-navy-900 mt-2"
+              data-mr="सोनेतारण कर्ज"
+              data-en="Gold Loan / Mortgage"
+            >
+              सोनेतारण कर्ज
+            </h3>
+            <p
+              class="text-xs text-slate-500 mt-2 mb-4"
+              data-mr="आपल्या सोन्यावर त्वरित कर्ज मिळवा अत्यल्प व्याजदरात. तात्काळ मंजुरी!"
+              data-en="Get instant loan against gold at nominal monthly interest rate. Quick approval!"
+            >
+              आपल्या सोन्यावर त्वरित कर्ज मिळवा अत्यल्प व्याजदरात. तात्काळ
+              मंजुरी!
+            </p>
+            <div
+              class="bg-amber-50 p-3 rounded-2xl text-center border border-amber-100 mb-4"
+            >
+              <span
+                class="text-xs text-slate-600 font-semibold block"
+                data-mr="मासिक व्याजदर"
+                data-en="Monthly Interest"
+                >मासिक व्याजदर</span
+              >
+              <span class="text-3xl font-black text-amber-600"
+                >1%
+                <span class="text-xs font-normal" data-mr="फक्त" data-en="only"
+                  >फक्त</span
+                ></span
+              >
+            </div>
+            <a
+              href="#enquiry"
+              onclick="preselectTopic('सोनेतारण कर्ज')"
+              class="block text-center w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-2.5 rounded-xl text-xs transition"
+              data-mr="कर्जासाठी अर्ज करा"
+              data-en="Apply Now"
+              >कर्जासाठी अर्ज करा</a
+            >
+          </div>
+
+          <!-- Land Loan Card -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-slate-200 shadow-md hover:shadow-xl transition duration-300 group"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl font-black mb-4 group-hover:scale-110 transition"
+            >
+              <i class="fa-solid fa-vector-square"></i>
+            </div>
+            <h3
+              class="text-xl font-bold text-navy-900 mt-2"
+              data-mr="जमीन तारण कर्ज"
+              data-en="Land Mortgage Loan"
+            >
+              जमीन तारण कर्ज
+            </h3>
+            <p
+              class="text-xs text-slate-500 mt-2 mb-4"
+              data-mr="शेती अथवा जमिनीच्या तारणावर आकर्षक व्याजदरात कर्ज उपलब्ध."
+              data-en="Flexible loans against land property for agricultural or personal requirements."
+            >
+              शेती अथवा जमिनीच्या तारणावर आकर्षक व्याजदरात कर्ज उपलब्ध.
+            </p>
+            <ul class="text-xs text-slate-600 space-y-2 mb-6">
+              <li class="flex items-center gap-1.5">
+                <i class="fa-solid fa-check text-emerald-500"></i>
+                <span data-mr="सुलभ हप्ते" data-en="Easy Repayment EMIs"
+                  >सुलभ हप्ते</span
+                >
+              </li>
+              <li class="flex items-center gap-1.5">
+                <i class="fa-solid fa-check text-emerald-500"></i>
+                <span data-mr="पारदर्शक प्रक्रिया" data-en="Transparent Process"
+                  >पारदर्शक प्रक्रिया</span
+                >
+              </li>
+            </ul>
+            <a
+              href="#enquiry"
+              onclick="preselectTopic('जमीन तारण कर्ज')"
+              class="block text-center w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-2.5 rounded-xl text-xs transition"
+              data-mr="अधिक माहिती घ्या"
+              data-en="Enquire Details"
+              >अधिक माहिती घ्या</a
+            >
+          </div>
+
+          <!-- Home Loan Card -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-slate-200 shadow-md hover:shadow-xl transition duration-300 group"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-2xl font-black mb-4 group-hover:scale-110 transition"
+            >
+              <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <h3
+              class="text-xl font-bold text-navy-900 mt-2"
+              data-mr="गृह तारण कर्ज"
+              data-en="Home Loan / Mortgage"
+            >
+              गृह तारण कर्ज
+            </h3>
+            <p
+              class="text-xs text-slate-500 mt-2 mb-4"
+              data-mr="आपले स्वप्नातील घर साकार करण्यासाठी अथवा घराच्या नूतनीकरणासाठी कर्ज."
+              data-en="Turn your dream home into reality or renovate existing house with hassle-free loans."
+            >
+              आपले स्वप्नातील घर साकार करण्यासाठी अथवा घराच्या नूतनीकरणासाठी
+              कर्ज.
+            </p>
+            <ul class="text-xs text-slate-600 space-y-2 mb-6">
+              <li class="flex items-center gap-1.5">
+                <i class="fa-solid fa-check text-emerald-500"></i>
+                <span
+                  data-mr="दीर्घ मुदत कालावधी"
+                  data-en="Longer Tenure Support"
+                  >दीर्घ मुदत कालावधी</span
+                >
+              </li>
+              <li class="flex items-center gap-1.5">
+                <i class="fa-solid fa-check text-emerald-500"></i>
+                <span data-mr="वाजवी व्याजदर" data-en="Reasonable Interest"
+                  >वाजवी व्याजदर</span
+                >
+              </li>
+            </ul>
+            <a
+              href="#enquiry"
+              onclick="preselectTopic('गृह तारण कर्ज')"
+              class="block text-center w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-2.5 rounded-xl text-xs transition"
+              data-mr="अधिक माहिती घ्या"
+              data-en="Enquire Details"
+              >अधिक माहिती घ्या</a
+            >
+          </div>
+
+          <!-- Business Loan Card -->
+          <div
+            class="bg-white rounded-3xl p-6 border border-slate-200 shadow-md hover:shadow-xl transition duration-300 group"
+          >
+            <div
+              class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center text-2xl font-black mb-4 group-hover:scale-110 transition"
+            >
+              <i class="fa-solid fa-briefcase"></i>
+            </div>
+            <h3
+              class="text-xl font-bold text-navy-900 mt-2"
+              data-mr="व्यवसाय कर्ज"
+              data-en="Business Loan"
+            >
+              व्यवसाय कर्ज
+            </h3>
+            <p
+              class="text-xs text-slate-500 mt-2 mb-4"
+              data-mr="व्यापार व उद्योगाच्या विस्तारासाठी भांडवली कर्ज पुरवठा."
+              data-en="Expand your business enterprise and fulfill working capital requirements quickly."
+            >
+              व्यापार व उद्योगाच्या विस्तारासाठी भांडवली कर्ज पुरवठा.
+            </p>
+            <ul class="text-xs text-slate-600 space-y-2 mb-6">
+              <li class="flex items-center gap-1.5">
+                <i class="fa-solid fa-check text-emerald-500"></i>
+                <span
+                  data-mr="व्यापाऱ्यांसाठी विशेष सोय"
+                  data-en="Special Terms for Traders"
+                  >व्यापाऱ्यांसाठी विशेष सोय</span
+                >
+              </li>
+              <li class="flex items-center gap-1.5">
+                <i class="fa-solid fa-check text-emerald-500"></i>
+                <span data-mr="जलद मंजुरी" data-en="Fast Processing"
+                  >जलद मंजुरी</span
+                >
+              </li>
+            </ul>
+            <a
+              href="#enquiry"
+              onclick="preselectTopic('व्यवसाय कर्ज')"
+              class="block text-center w-full bg-slate-800 hover:bg-slate-900 text-white font-bold py-2.5 rounded-xl text-xs transition"
+              data-mr="अधिक माहिती घ्या"
+              data-en="Enquire Details"
+              >अधिक माहिती घ्या</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Deposit Calculator -->
+    <section id="calculator" class="py-16 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="bg-gradient-to-br from-navy-900 via-navy-800 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-2xl"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5 space-y-4">
+              <span
+                class="text-xs font-bold text-amber-400 uppercase tracking-widest bg-white/10 px-3 py-1 rounded-full"
+                data-mr="अंदाजित परतावा शोधा"
+                data-en="Calculate Yield"
+                >अंदाजित परतावा शोधा</span
+              >
+              <h2
+                class="text-3xl font-extrabold text-amber-200"
+                data-mr="ठेव व्याज परतावा कॅल्क्युलेटर"
+                data-en="Deposit Interest Calculator"
+              >
+                ठेव व्याज परतावा कॅल्क्युलेटर
+              </h2>
+              <p
+                class="text-slate-300 text-sm leading-relaxed"
+                data-mr="आपल्या मुदत ठेवीचा संभाव्य परतावा खालील कॅल्क्युलेटरद्वारे त्वरित तपासा."
+                data-en="Estimate your potential maturity return based on investment amount and tenure."
+              >
+                आपल्या मुदत ठेवीचा संभाव्य परतावा खालील कॅल्क्युलेटरद्वारे
+                त्वरित तपासा.
+              </p>
+              <div
+                class="bg-white/10 p-4 rounded-2xl border border-white/10 space-y-2 text-xs"
+              >
+                <p class="text-amber-300 font-bold flex items-center gap-1">
+                  <i class="fa-solid fa-lightbulb"></i>
+                  <span data-mr="टीप:" data-en="Note:">टीप:</span>
+                </p>
+                <p
+                  class="text-slate-300"
+                  data-mr="हे मूळ व्याजदरावर आधारित अंदाजित मूल्य आहे. अचूक माहितीसाठी जवळच्या शाखेशी संपर्क साधा."
+                  data-en="Calculated figures are indicative. Final maturity depends on society terms and specific deposit schemes."
+                >
+                  हे मूळ व्याजदरावर आधारित अंदाजित मूल्य आहे. अचूक माहितीसाठी
+                  जवळच्या शाखेशी संपर्क साधा.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="lg:col-span-7 bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-lg"
+            >
+              <form
+                id="calcForm"
+                onsubmit="
+                  event.preventDefault();
+                  calculateDeposit();
+                "
+                class="space-y-4"
+              >
+                <div>
+                  <label
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    data-mr="ठेव रक्कम (₹)"
+                    data-en="Deposit Amount (₹)"
+                    >ठेव रक्कम (₹)</label
+                  >
+                  <input
+                    type="number"
+                    id="calcAmount"
+                    value="100000"
+                    min="1000"
+                    step="1000"
+                    class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-2.5 font-bold text-navy-900 focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                  />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-700 mb-1"
+                      data-mr="कालावधी कालावधी"
+                      data-en="Deposit Tenure"
+                      >कालावधी कालावधी</label
+                    >
+                    <select
+                      id="calcTenure"
+                      onchange="updateCalcRate()"
+                      class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-2.5 font-semibold text-slate-800 focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                    >
+                      <option
+                        value="0.2"
+                        data-mr="४६ ते ९१ दिवस (4.00%)"
+                        data-en="46 to 91 Days (4.00%)"
+                      >
+                        ४६ ते ९१ दिवस (4.00%)
+                      </option>
+                      <option
+                        value="0.5"
+                        data-mr="९२ दिवस ते १ वर्ष (7.00%)"
+                        data-en="92 Days to 1 Yr (7.00%)"
+                      >
+                        ९२ दिवस ते १ वर्ष (7.00%)
+                      </option>
+                      <option
+                        value="1.5"
+                        data-mr="१ वर्ष ते २ वर्ष (8.00%)"
+                        data-en="1 to 2 Years (8.00%)"
+                      >
+                        १ वर्ष ते २ वर्ष (8.00%)
+                      </option>
+                      <option
+                        value="2.5"
+                        data-mr="२ वर्ष ते ३ वर्ष (9.00%)"
+                        data-en="2 to 3 Years (9.00%)"
+                      >
+                        २ वर्ष ते ३ वर्ष (9.00%)
+                      </option>
+                      <option
+                        value="4.0"
+                        selected
+                        data-mr="३ वर्ष ते ५ वर्ष (10.00%)"
+                        data-en="3 to 5 Years (10.00%)"
+                      >
+                        ३ वर्ष ते ५ वर्ष (10.00%)
+                      </option>
+                      <option
+                        value="1.52"
+                        data-mr="जय जवान ५५५ दिवस (9.50%)"
+                        data-en="Jay Jawan 555 Days (9.50%)"
+                      >
+                        जय जवान ५५५ दिवस (9.50%)
+                      </option>
+                      <option
+                        value="0.6"
+                        data-mr="दिपललक्ष्मी २२२ दिवस (8.50%)"
+                        data-en="Diplakshmi 222 Days (8.50%)"
+                      >
+                        दिपललक्ष्मी २२२ दिवस (8.50%)
+                      </option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label
+                      class="block text-xs font-bold text-slate-700 mb-1"
+                      data-mr="अंदाजित व्याजदर (%)"
+                      data-en="Interest Rate (%)"
+                      >अंदाजित व्याजदर (%)</label
+                    >
+                    <input
+                      type="text"
+                      id="calcRate"
+                      value="10.00%"
+                      readonly
+                      class="w-full bg-slate-100 border border-slate-300 rounded-xl px-4 py-2.5 font-bold text-emerald-600 cursor-not-allowed"
+                    />
+                  </div>
+                </div>
+
+                <button
+                  type="submit"
+                  class="w-full bg-brand-600 hover:bg-brand-700 text-white font-extrabold py-3 rounded-xl transition shadow-md text-sm"
+                  data-mr="परतावा गणती करा"
+                  data-en="Calculate Maturity Value"
+                >
+                  परतावा गणती करा
+                </button>
+              </form>
+
+              <div
+                class="mt-6 pt-4 border-t border-slate-200 grid grid-cols-2 gap-4 text-center"
+              >
+                <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                  <span
+                    class="text-xs text-slate-500 font-semibold block"
+                    data-mr="अंदाजित मिळणारे व्याज"
+                    data-en="Estimated Interest"
+                    >अंदाजित मिळणारे व्याज</span
+                  >
+                  <span
+                    id="resInterest"
+                    class="text-xl font-extrabold text-brand-600"
+                    >₹ ४०,०००</span
+                  >
+                </div>
+                <div
+                  class="bg-emerald-50 p-3 rounded-xl border border-emerald-200"
+                >
+                  <span
+                    class="text-xs text-emerald-800 font-semibold block"
+                    data-mr="एकूण मुदत रक्कम"
+                    data-en="Total Maturity Value"
+                    >एकूण मुदत रक्कम</span
+                  >
+                  <span
+                    id="resTotal"
+                    class="text-xl font-black text-emerald-600"
+                    >₹ १,४०,०००</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Institutional Highlights -->
+    <section class="py-16 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span
+            class="text-navy-900 font-extrabold text-xs uppercase tracking-widest bg-slate-200 px-3 py-1 rounded-full"
+            data-mr="पतसंस्थेची वैशिष्ट्ये"
+            data-en="Why Choose Us"
+            >पतसंस्थेची वैशिष्ट्ये</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3"
+            data-mr="संस्थेची ठळक वैशिष्ट्ये व सेवा"
+            data-en="Institutional Highlights & Values"
+          >
+            संस्थेची ठळक वैशिष्ट्ये व सेवा
+          </h2>
+          <p
+            class="text-slate-600 mt-2 text-sm sm:text-base"
+            data-mr="गेल्या २३ वर्षांपासून सभासदांच्या विश्वासास पात्र ठरलेली अग्रणी संस्था."
+            data-en="Building financial trust and strong community progress for over two decades."
+          >
+            गेल्या २३ वर्षांपासून सभासदांच्या विश्वासास पात्र ठरलेली अग्रणी
+            संस्था.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl font-bold"
+            >
+              <i class="fa-solid fa-building-circle-check"></i>
+            </div>
+            <h4
+              class="font-bold text-navy-900 text-base"
+              data-mr="सुसज्ज व स्वमालकीचे कार्यालय"
+              data-en="Self-Owned Modern Head Office"
+            >
+              सुसज्ज व स्वमालकीचे कार्यालय
+            </h4>
+            <p
+              class="text-xs text-slate-500"
+              data-mr="प्रशासकीय कार्यालय शिवनेरी सह. गृह. संस्था, विक्रोळी (प.), मुंबई येथे स्वमालकीच्या जागेत कार्यरत."
+              data-en="Fully equipped owned corporate office premises at Vikhroli (W), Mumbai."
+            >
+              प्रशासकीय कार्यालय शिवनेरी सह. गृह. संस्था, विक्रोळी (प.), मुंबई
+              येथे स्वमालकीच्या जागेत कार्यरत.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl font-bold"
+            >
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h4
+              class="font-bold text-navy-900 text-base"
+              data-mr="संपूर्ण संगणकीकृत कारभार"
+              data-en="100% Computerized System"
+            >
+              संपूर्ण संगणकीकृत कारभार
+            </h4>
+            <p
+              class="text-xs text-slate-500"
+              data-mr="अद्ययावत संगणक प्रणाली व तंत्रज्ञानाद्वारे सर्व व्यवहार पारदर्शक व जलद गतीने."
+              data-en="Modern computerized accounting ensuring absolute transparency & fast banking."
+            >
+              अद्ययावत संगणक प्रणाली व तंत्रज्ञानाद्वारे सर्व व्यवहार पारदर्शक व
+              जलद गतीने.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl font-bold"
+            >
+              <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <h4
+              class="font-bold text-navy-900 text-base"
+              data-mr="सेवाभावी संचालक मंडळ"
+              data-en="Dedicated Board of Directors"
+            >
+              सेवाभावी संचालक मंडळ
+            </h4>
+            <p
+              class="text-xs text-slate-500"
+              data-mr="कुशल, सेवाभावी, सर्वांशी आपुलकीने व जिव्हाळ्याने वागणारे अनुभवी संचालक मंडळ."
+              data-en="Experienced board committed to warm, member-centric cooperative values."
+            >
+              कुशल, सेवाभावी, सर्वांशी आपुलकीने व जिव्हाळ्याने वागणारे अनुभवी
+              संचालक मंडळ.
+            </p>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm space-y-3"
+          >
+            <div
+              class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl font-bold"
+            >
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <h4
+              class="font-bold text-navy-900 text-base"
+              data-mr="तत्पर व नम्र कर्मचारी वर्ग"
+              data-en="Courteous Staff & Agents"
+            >
+              तत्पर व नम्र कर्मचारी वर्ग
+            </h4>
+            <p
+              class="text-xs text-slate-500"
+              data-mr="आदराने व सन्मानपूर्वक तत्पर सेवा देणारा कर्मचारी वर्ग व दैनंदिन ठेव प्रतिनिधी."
+              data-en="Prompt and respectful service by branch staff & doorstep collection agents."
+            >
+              आदराने व सन्मानपूर्वक तत्पर सेवा देणारा कर्मचारी वर्ग व दैनंदिन
+              ठेव प्रतिनिधी.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete 11 Branch Network Directory Section -->
+    <section id="branches" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10"
+        >
+          <div>
+            <span
+              class="text-brand-600 font-extrabold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1 rounded-full border border-brand-200"
+              data-mr="शाखा विस्तार"
+              data-en="Branch Directory"
+              >शाखा विस्तार</span
+            >
+            <h2
+              class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2"
+              data-mr="आमच्या सर्व ११ शाखांची यादी"
+              data-en="Our 11 Branch Network Across Mumbai & Maharashtra"
+            >
+              आमच्या सर्व ११ शाखांची यादी
+            </h2>
+          </div>
+
+          <!-- Branch Search Input -->
+          <div class="w-full md:w-72">
+            <div class="relative">
+              <i
+                class="fa-solid fa-magnifying-glass absolute left-3.5 top-3 text-slate-400 text-sm"
+              ></i>
+              <input
+                type="text"
+                id="branchSearch"
+                onkeyup="filterBranches()"
+                placeholder="शाखा किंवा शहर शोधा..."
+                class="w-full bg-slate-50 border border-slate-300 rounded-xl pl-10 pr-4 py-2 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-brand-500 focus:outline-none"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Branch Directory Cards Grid -->
+        <div
+          id="branchGrid"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <!-- 1. Vikhroli -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-navy-900 text-amber-300 px-2.5 py-0.5 rounded-full"
+                data-mr="विक्रोळी शाखा (मुख्य)"
+                data-en="Vikhroli Branch (Main)"
+                >विक्रोळी शाखा (मुख्य)</span
+              >
+              <i class="fa-solid fa-building-flag text-brand-600"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="शिवनेरी सह. गृह. संस्था, शिवाजी नगर, पार्कसाईट, विक्रोळी (प.), मुंबई ४०० ०७९."
+              data-en="Shivneri CHS, Shivaji Nagar, Parksite, Vikhroli (W), Mumbai 400079."
+            >
+              शिवनेरी सह. गृह. संस्था, शिवाजी नगर, पार्कसाईट, विक्रोळी (प.),
+              मुंबई ४०० ०७९.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६१
+                / ७७१९८४३५१३
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. नीलेश शिंदे"
+                  data-en="Manager: Shri Nilesh Shinde"
+                  >शाखा व्यवस्थापक: श्री. नीलेश शिंदे</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 2. Shedgewadi -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="शेडगेवाडी शाखा"
+                data-en="Shedgewadi Branch"
+                >शेडगेवाडी शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="मु. पो. शेडगेवाडी, ता. शिराळा, जि. सांगली."
+              data-en="At Post Shedgewadi, Taluka Shirala, Dist. Sangli."
+            >
+              मु. पो. शेडगेवाडी, ता. शिराळा, जि. सांगली.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६६
+                / ९२७१२०४९७२
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. आबाजी साळुंखे"
+                  data-en="Manager: Shri Abaji Salunkhe"
+                  >शाखा व्यवस्थापक: श्री. आबाजी साळुंखे</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 3. Ghatkopar -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="घाटकोपर (पू.) शाखा"
+                data-en="Ghatkopar (E) Branch"
+                >घाटकोपर (पू.) शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="चिंतु कोळी चाळ, जनता सोसायटी मार्ग, रायगड चौक, एस.एम. गार्डन समोर, घाटकोपर (पू.), मुंबई ८६."
+              data-en="Chintu Koli Chawl, Janta Society Marg, Raigad Chowk, Opp. SM Garden, Ghatkopar (E), Mumbai 86."
+            >
+              चिंतु कोळी चाळ, जनता सोसायटी मार्ग, रायगड चौक, एस.एम. गार्डन समोर,
+              घाटकोपर (पू.), मुंबई ८६.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६२
+                / ८२६८७१८८२९
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. प्रकाश माळी"
+                  data-en="Manager: Shri Prakash Mali"
+                  >शाखा व्यवस्थापक: श्री. प्रकाश माळी</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 4. Masjid Bunder -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="मस्जिद बंदर शाखा"
+                data-en="Masjid Bunder Branch"
+                >मस्जिद बंदर शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="१०६, मांडवी नवजीवन प्रिमायसेस सह. गृ.नि. संस्था, १ ला मजला, बँक ऑफ बडोदाच्या बाजूला, १२१-२७ काजी सैय्यद स्ट्रीट, मुंबई ०३."
+              data-en="106, Mandvi Navjeevan Premises CHS, 1st Floor, Next to Bank of Baroda, 121-27 Kazi Sayyed Street, Mumbai 03."
+            >
+              १०६, मांडवी नवजीवन प्रिमायसेस सह. गृ.नि. संस्था, १ ला मजला, बँक ऑफ
+              बडोदाच्या बाजूला, १२१-२७ काजी सैय्यद स्ट्रीट, मुंबई ०३.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६३
+                / ९८२१२७१४१६
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. राजाराम खबाले"
+                  data-en="Manager: Shri Rajaram Khabale"
+                  >शाखा व्यवस्थापक: श्री. राजाराम खबाले</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 5. Vashi -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="वाशी (नवी मुंबई) शाखा"
+                data-en="Vashi (Navi Mumbai) Branch"
+                >वाशी (नवी मुंबई) शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="अ-१/६४/८, कमला निवास, १ ला मजला, एपीएमसी फ्रूट मार्केटसमोर, सेक्टर-२१, वाशी-तुर्भे रोड, नवी मुंबई ७०५."
+              data-en="A-1/64/8, Kamala Nivas, 1st Floor, Opp. APMC Fruit Market, Sector-21, Vashi-Turbhe Road, Navi Mumbai 705."
+            >
+              अ-१/६४/८, कमला निवास, १ ला मजला, एपीएमसी फ्रूट मार्केटसमोर,
+              सेक्टर-२१, वाशी-तुर्भे रोड, नवी मुंबई ७०५.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६४
+                / ८६५२३८१५२२
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा संपर्क: वाशी शाखा"
+                  data-en="Manager: Vashi Branch"
+                  >शाखा संपर्क: वाशी शाखा</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 6. Malkapur -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="मलकापूर शाखा"
+                data-en="Malkapur Branch"
+                >मलकापूर शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="कोल्हापूर-रत्नागिरी रोड, गणेश मंदिराच्या बाजूला, मलकापूर, ता. शाहूवाडी, जि. कोल्हापूर."
+              data-en="Kolhapur-Ratnagiri Road, Next to Ganesh Temple, Malkapur, Taluka Shahuwadi, Dist. Kolhapur."
+            >
+              कोल्हापूर-रत्नागिरी रोड, गणेश मंदिराच्या बाजूला, मलकापूर, ता.
+              शाहूवाडी, जि. कोल्हापूर.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६७
+                / ९८७०९००८१२
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. भाऊ पाटील"
+                  data-en="Manager: Shri Bhau Patil"
+                  >शाखा व्यवस्थापक: श्री. भाऊ पाटील</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 7. Bambavde -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="बांबवडे शाखा"
+                data-en="Bambavde Branch"
+                >बांबवडे शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="मु. पो. बांबवडे, ता. शाहूवाडी, जि. कोल्हापूर."
+              data-en="At Post Bambavde, Taluka Shahuwadi, Dist. Kolhapur."
+            >
+              मु. पो. बांबवडे, ता. शाहूवाडी, जि. कोल्हापूर.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६८
+                / ९०१११८६४८४
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. सुधीर कुंभार"
+                  data-en="Manager: Shri Sudhir Kumbhar"
+                  >शाखा व्यवस्थापक: श्री. सुधीर कुंभार</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 8. Kalwa Thane -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="कळवा (पू.) ठाणे शाखा"
+                data-en="Kalwa (E) Thane Branch"
+                >कळवा (पू.) ठाणे शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="गाळा नं. ८, मार्गेश्वर हौसिंग सोसायटी, घोलाई नगर, पारसिक, कळवा (पू.), जि. ठाणे."
+              data-en="Shop No. 8, Margeshwar Housing Society, Gholai Nagar, Parsik, Kalwa (E), Dist. Thane."
+            >
+              गाळा नं. ८, मार्गेश्वर हौसिंग सोसायटी, घोलाई नगर, पारसिक, कळवा
+              (पू.), जि. ठाणे.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६५
+                / ८१६९२२७९२०
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. अजय पाटील"
+                  data-en="Manager: Shri Ajay Patil"
+                  >शाखा व्यवस्थापक: श्री. अजय पाटील</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 9. 32 Shirala -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="३२ शिराळा शाखा"
+                data-en="32 Shirala Branch"
+                >३२ शिराळा शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="मु. पो. ३२ शिराळा, ता. शिराळा, जि. सांगली."
+              data-en="At Post 32 Shirala, Taluka Shirala, Dist. Sangli."
+            >
+              मु. पो. ३२ शिराळा, ता. शिराळा, जि. सांगली.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९७१
+                / ९८२३३५५८५८
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. शांताराम खिलारे"
+                  data-en="Manager: Shri Shantaram Khilare"
+                  >शाखा व्यवस्थापक: श्री. शांताराम खिलारे</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 10. Sagaon Shirala -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="सागाव शाखा"
+                data-en="Sagaon Branch"
+                >सागाव शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="मु. पो. सागाव, ता. शिराळा, जि. सांगली."
+              data-en="At Post Sagaon, Taluka Shirala, Dist. Sangli."
+            >
+              मु. पो. सागाव, ता. शिराळा, जि. सांगली.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९७०
+                / ७०२०८२५७५६
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. दिलीप वडगावकर"
+                  data-en="Manager: Shri Dilip Vadgaonkar"
+                  >शाखा व्यवस्थापक: श्री. दिलीप वडगावकर</span
+                >
+              </p>
+            </div>
+          </div>
+
+          <!-- 11. Kasegaon Walwa -->
+          <div
+            class="branch-card bg-slate-50 p-6 rounded-3xl border border-slate-200 hover:border-brand-300 hover:shadow-lg transition space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <span
+                class="text-xs font-black bg-slate-800 text-slate-200 px-2.5 py-0.5 rounded-full"
+                data-mr="कासेगाव शाखा"
+                data-en="Kasegaon Branch"
+                >कासेगाव शाखा</span
+              >
+              <i class="fa-solid fa-location-dot text-slate-400"></i>
+            </div>
+            <p
+              class="text-xs text-slate-600 leading-relaxed"
+              data-mr="मु. पो. कासेगाव, ता. वाळवा, जि. सांगली."
+              data-en="At Post Kasegaon, Taluka Walwa, Dist. Sangli."
+            >
+              मु. पो. कासेगाव, ता. वाळवा, जि. सांगली.
+            </p>
+            <div
+              class="pt-2 border-t border-slate-200 text-xs text-slate-700 font-semibold space-y-1"
+            >
+              <p>
+                <i class="fa-solid fa-phone text-brand-600 w-4"></i> ९२७१२०४९६९
+                / ९१५६०४११३५
+              </p>
+              <p>
+                <i class="fa-solid fa-user-check text-slate-400 w-4"></i>
+                <span
+                  data-mr="शाखा व्यवस्थापक: श्री. नीलेश पाटील"
+                  data-en="Manager: Shri Nilesh Patil"
+                  >शाखा व्यवस्थापक: श्री. नीलेश पाटील</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Board of Directors & Leadership Hierarchy -->
+    <section id="leadership" class="py-16 bg-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span
+            class="text-navy-900 font-extrabold text-xs uppercase tracking-widest bg-slate-200 px-3 py-1 rounded-full"
+            data-mr="मार्गदर्शक व नेतृत्व"
+            data-en="Leadership"
+            >मार्गदर्शक व नेतृत्व</span
+          >
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3"
+            data-mr="संचालक मंडळ व मुख्य अधिकारी वर्ग"
+            data-en="Board of Directors & Management Team"
+          >
+            संचालक मंडळ व मुख्य अधिकारी वर्ग
+          </h2>
+          <p
+            class="text-slate-600 mt-2 text-sm sm:text-base"
+            data-mr="संस्थेला योग्य दिशा देणारे अनुभवी व तत्पर नेतृत्व."
+            data-en="Guiding the institution with dedication, vision, and member welfare."
+          >
+            संस्थेला योग्य दिशा देणारे अनुभवी व तत्पर नेतृत्व.
+          </p>
+        </div>
+
+        <!-- Key Leadership Profiles -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10">
+          <!-- Chairperson -->
+          <div
+            class="bg-white p-6 rounded-3xl border-2 border-amber-400 shadow-md text-center space-y-3 relative overflow-hidden"
+          >
+            <div
+              class="w-20 h-20 rounded-full festive-gradient mx-auto flex items-center justify-center text-white text-3xl font-black shadow-md"
+            >
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <div>
+              <span
+                class="bg-amber-100 text-amber-900 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase"
+                data-mr="अध्यक्षा"
+                data-en="Chairperson"
+                >अध्यक्षा</span
+              >
+              <h3
+                class="text-lg font-extrabold text-navy-900 mt-1"
+                data-mr="श्रीमती रंजना बाजीराव पाटील"
+                data-en="Smt. Ranjana Bajirao Patil"
+              >
+                श्रीमती रंजना बाजीराव पाटील
+              </h3>
+              <p
+                class="text-xs text-slate-500 font-medium"
+                data-mr="बाजीराव पाटील पतसंस्था"
+                data-en="Bajirao Patil Credit Society"
+              >
+                बाजीराव पाटील पतसंस्था
+              </p>
+            </div>
+          </div>
+
+          <!-- Vice Chairman -->
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-md text-center space-y-3"
+          >
+            <div
+              class="w-20 h-20 rounded-full bg-navy-900 mx-auto flex items-center justify-center text-amber-400 text-3xl font-black shadow-md"
+            >
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <div>
+              <span
+                class="bg-slate-100 text-slate-800 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase"
+                data-mr="उपाध्यक्ष"
+                data-en="Vice Chairman"
+                >उपाध्यक्ष</span
+              >
+              <h3
+                class="text-lg font-extrabold text-navy-900 mt-1"
+                data-mr="श्री. विठ्ठल गायकवाड"
+                data-en="Shri Vitthal Gaikwad"
+              >
+                श्री. विठ्ठल गायकवाड
+              </h3>
+              <p
+                class="text-xs text-slate-500 font-medium"
+                data-mr="संचालक मंडळ"
+                data-en="Board of Directors"
+              >
+                संचालक मंडळ
+              </p>
+            </div>
+          </div>
+
+          <!-- Managing Director -->
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-md text-center space-y-3"
+          >
+            <div
+              class="w-20 h-20 rounded-full bg-slate-800 mx-auto flex items-center justify-center text-white text-3xl font-black shadow-md"
+            >
+              <i class="fa-solid fa-user-gear"></i>
+            </div>
+            <div>
+              <span
+                class="bg-slate-100 text-slate-800 text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase"
+                data-mr="व्य. स. सदस्य"
+                data-en="Managing Director"
+                >व्य. स. सदस्य</span
+              >
+              <h3
+                class="text-lg font-extrabold text-navy-900 mt-1"
+                data-mr="श्री. तुकाराम पाटील"
+                data-en="Shri Tukaram Patil"
+              >
+                श्री. तुकाराम पाटील
+              </h3>
+              <p
+                class="text-xs text-slate-500 font-medium"
+                data-mr="प्रशासकीय प्रमुख"
+                data-en="Executive Management"
+              >
+                प्रशासकीय प्रमुख
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other Directors & Key Key Officials List -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Board of Directors List -->
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm"
+          >
+            <h3
+              class="text-lg font-extrabold text-navy-900 border-b border-slate-200 pb-3 mb-4 flex items-center gap-2"
+            >
+              <i class="fa-solid fa-users text-brand-600"></i>
+              <span data-mr="मा. संचालक मंडळ" data-en="Board Directors"
+                >मा. संचालक मंडळ</span
+              >
+            </h3>
+            <div
+              class="grid grid-cols-2 gap-3 text-xs font-semibold text-slate-700"
+            >
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. लक्ष्मण पाटील (संचालक)"
+                data-en="• Shri Laxman Patil (Director)"
+              >
+                • श्री. लक्ष्मण पाटील (संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. पांडुरंग इमडे (संचालक)"
+                data-en="• Shri Pandurang Imde (Director)"
+              >
+                • श्री. पांडुरंग इमडे (संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. प्रविण शिरगांवकर (संचालक)"
+                data-en="• Shri Pravin Shirgaonkar (Director)"
+              >
+                • श्री. प्रविण शिरगांवकर (संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. संपत पाटील (संचालक)"
+                data-en="• Shri Sampat Patil (Director)"
+              >
+                • श्री. संपत पाटील (संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. मारूती पाटील (संचालक)"
+                data-en="• Shri Maruti Patil (Director)"
+              >
+                • श्री. मारूती पाटील (संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. सतिश बांगर (संचालक)"
+                data-en="• Shri Satish Bangar (Director)"
+              >
+                • श्री. सतिश बांगर (संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• सौ. सुचिता गाडे (संचालिका)"
+                data-en="• Sau. Suchita Gade (Director)"
+              >
+                • सौ. सुचिता गाडे (संचालिका)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• सौ. श्वेता पाटील (संचालिका)"
+                data-en="• Sau. Shweta Patil (Director)"
+              >
+                • सौ. श्वेता पाटील (संचालिका)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. रामचंद्र पाटील (संचालक)"
+                data-en="• Shri Ramchandra Patil (Director)"
+              >
+                • श्री. रामचंद्र पाटील (संचालक)
+              </div>
+              <div
+                class="p-2 bg-amber-50 rounded-xl text-amber-900 font-bold"
+                data-mr="• श्री. भगवान पाटील (तज्ञ संचालक)"
+                data-en="• Shri Bhagwan Patil (Expert Dir)"
+              >
+                • श्री. भगवान पाटील (तज्ञ संचालक)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. महादेव सावंत (सल्लागार)"
+                data-en="• Shri Mahadev Sawant (Advisor)"
+              >
+                • श्री. महादेव सावंत (सल्लागार)
+              </div>
+              <div
+                class="p-2 bg-slate-50 rounded-xl"
+                data-mr="• श्री. रामदास लिलिओ (मार्गदर्शक)"
+                data-en="• Shri Ramdas Lilio (Guide)"
+              >
+                • श्री. रामदास लिलिओ (मार्गदर्शक)
+              </div>
+            </div>
+          </div>
+
+          <!-- Key Executive Officers -->
+          <div
+            class="bg-white p-6 rounded-3xl border border-slate-200 shadow-sm"
+          >
+            <h3
+              class="text-lg font-extrabold text-navy-900 border-b border-slate-200 pb-3 mb-4 flex items-center gap-2"
+            >
+              <i class="fa-solid fa-user-gear text-brand-600"></i>
+              <span
+                data-mr="मुख्य प्रशासकीय अधिकारी वर्ग"
+                data-en="Key Administrative Officers"
+                >मुख्य प्रशासकीय अधिकारी वर्ग</span
+              >
+            </h3>
+            <div class="space-y-2.5 text-xs font-medium">
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. बाळासाहेब पाटील"
+                  data-en="Shri Balasaheb Patil"
+                  >श्री. बाळासाहेब पाटील</span
+                >
+                <span
+                  class="bg-brand-100 text-brand-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="मुख्य कार्यकारी अधिकारी (CEO)"
+                  data-en="Chief Executive Officer"
+                  >मुख्य कार्यकारी अधिकारी (CEO)</span
+                >
+              </div>
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. दिलीप पाटील"
+                  data-en="Shri Dilip Patil"
+                  >श्री. दिलीप पाटील</span
+                >
+                <span
+                  class="bg-slate-200 text-slate-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="मुख्य व्यवस्थापक"
+                  data-en="Chief General Manager"
+                  >मुख्य व्यवस्थापक</span
+                >
+              </div>
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. आर. पाटील"
+                  data-en="Shri R. Patil"
+                  >श्री. आर. पाटील</span
+                >
+                <span
+                  class="bg-slate-200 text-slate-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="ग्रामीण प्र. अधिकारी"
+                  data-en="Rural Dept Officer"
+                  >ग्रामीण प्र. अधिकारी</span
+                >
+              </div>
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. सुनिल पाटील"
+                  data-en="Shri Sunil Patil"
+                  >श्री. सुनिल पाटील</span
+                >
+                <span
+                  class="bg-slate-200 text-slate-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="विभागीय अधिकारी (मुंबई)"
+                  data-en="Divisional Officer (Mumbai)"
+                  >विभागीय अधिकारी (मुंबई)</span
+                >
+              </div>
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. प्रमोद पाटील"
+                  data-en="Shri Pramod Patil"
+                  >श्री. प्रमोद पाटील</span
+                >
+                <span
+                  class="bg-slate-200 text-slate-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="विभागीय अधिकारी (ग्रामीण)"
+                  data-en="Divisional Officer (Rural)"
+                  >विभागीय अधिकारी (ग्रामीण)</span
+                >
+              </div>
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. प्रकाश पाटील"
+                  data-en="Shri Prakash Patil"
+                  >श्री. प्रकाश पाटील</span
+                >
+                <span
+                  class="bg-slate-200 text-slate-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="मुख्य वसुली अधिकारी"
+                  data-en="Chief Recovery Officer"
+                  >मुख्य वसुली अधिकारी</span
+                >
+              </div>
+              <div
+                class="flex justify-between items-center p-2.5 bg-slate-50 rounded-xl border border-slate-100"
+              >
+                <span
+                  class="font-bold text-navy-900"
+                  data-mr="श्री. संजय इंदलकर"
+                  data-en="Shri Sanjay Indalkar"
+                  >श्री. संजय इंदलकर</span
+                >
+                <span
+                  class="bg-slate-200 text-slate-800 font-bold px-2 py-0.5 rounded"
+                  data-mr="संगणक विभाग प्रमुख"
+                  data-en="IT / Computer Dept Head"
+                  >संगणक विभाग प्रमुख</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Customer Enquiry & Contact Form -->
+    <section id="enquiry" class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <!-- Left Address & Helpline Details -->
+          <div class="lg:col-span-5 space-y-6">
+            <span
+              class="text-brand-600 font-extrabold text-xs uppercase tracking-widest bg-brand-50 px-3 py-1 rounded-full border border-brand-200"
+              data-mr="संपर्क केंद्र"
+              data-en="Contact Us"
+              >संपर्क केंद्र</span
+            >
+            <h2
+              class="text-3xl font-extrabold text-navy-900"
+              data-mr="आपले प्रश्न व चौकशी आम्हाला पाठवा"
+              data-en="Get In Touch With Us"
+            >
+              आपले प्रश्न व चौकशी आम्हाला पाठवा
+            </h2>
+            <p
+              class="text-slate-600 text-sm leading-relaxed"
+              data-mr="आमचे प्रतिनिधी आपल्या चौकशीचे त्वरित निरसन करतील."
+              data-en="Our representative will assist you regarding any deposit scheme, gold loan or branch services."
+            >
+              आमचे प्रतिनिधी आपल्या चौकशीचे त्वरित निरसन करतील.
+            </p>
+
+            <div class="space-y-4 text-xs font-semibold">
+              <div
+                class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex items-start gap-3"
+              >
+                <i
+                  class="fa-solid fa-location-dot text-brand-600 text-lg mt-0.5"
+                ></i>
+                <div>
+                  <p
+                    class="font-bold text-navy-900 text-sm"
+                    data-mr="प्रशासकीय कार्यालय"
+                    data-en="Administrative Office"
+                  >
+                    प्रशासकीय कार्यालय
+                  </p>
+                  <p
+                    class="text-slate-600 mt-1"
+                    data-mr="शिवनेरी सह. गृह. संस्था, शिवाजी नगर, पार्कसाईट, विक्रोळी (प.), मुंबई- ४०० ०७९."
+                    data-en="Shivneri Co-op Housing Society, Shivaji Nagar, Parksite, Vikhroli (W), Mumbai - 400079."
+                  >
+                    शिवनेरी सह. गृह. संस्था, शिवाजी नगर, पार्कसाईट, विक्रोळी
+                    (प.), मुंबई- ४०० ०७९.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="bg-slate-50 p-4 rounded-2xl border border-slate-200 flex items-start gap-3"
+              >
+                <i
+                  class="fa-solid fa-phone-volume text-brand-600 text-lg mt-0.5"
+                ></i>
+                <div>
+                  <p
+                    class="font-bold text-navy-900 text-sm"
+                    data-mr="फोन नंबर"
+                    data-en="Helpline Phone"
+                  >
+                    फोन नंबर
+                  </p>
+                  <p class="text-slate-600 mt-1">
+                    ९२७१२०४६७३ / ९२७१२०४६७५ / ९२७१२०४६७४
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Online Form -->
+          <div
+            class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm"
+          >
+            <form
+              id="enquiryForm"
+              onsubmit="handleFormSubmit(event)"
+              class="space-y-4"
+            >
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    data-mr="पूर्ण नाव *"
+                    data-en="Full Name *"
+                    >पूर्ण नाव *</label
+                  >
+                  <input
+                    type="text"
+                    required
+                    placeholder="तुमचे नाव टाका"
+                    class="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-xs font-semibold focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    data-mr="मोबाइल नंबर *"
+                    data-en="Mobile Number *"
+                    >मोबाइल नंबर *</label
+                  >
+                  <input
+                    type="tel"
+                    required
+                    placeholder="१० अंकी मोबाइल नंबर"
+                    class="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-xs font-semibold focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    data-mr="जवळची शाखा *"
+                    data-en="Nearest Branch *"
+                    >जवळची शाखा *</label
+                  >
+                  <select
+                    required
+                    class="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-xs font-semibold focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                  >
+                    <option
+                      value=""
+                      data-mr="शाखा निवडा"
+                      data-en="Select Branch"
+                    >
+                      शाखा निवडा
+                    </option>
+                    <option>विक्रोळी (मुंबई)</option>
+                    <option>घाटकोपर (मुंबई)</option>
+                    <option>मस्जिद बंदर (मुंबई)</option>
+                    <option>वाशी (नवी मुंबई)</option>
+                    <option>कळवा (ठाणे)</option>
+                    <option>शेडगेवाडी (सांगली)</option>
+                    <option>मलकापूर (कोल्हापूर)</option>
+                    <option>बांबवडे (कोल्हापूर)</option>
+                    <option>३२ शिराळा (सांगली)</option>
+                    <option>सागाव (सांगली)</option>
+                    <option>कासेगाव (सांगली)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    data-mr="चौकशी विषय *"
+                    data-en="Enquiry Subject *"
+                    >चौकशी विषय *</label
+                  >
+                  <select
+                    id="enquirySubject"
+                    required
+                    class="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-xs font-semibold focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                  >
+                    <option
+                      value=""
+                      data-mr="विषय निवडा"
+                      data-en="Select Topic"
+                    >
+                      विषय निवडा
+                    </option>
+                    <option>दिपललक्ष्मी ठेव योजना</option>
+                    <option>जय जवान रौप्य महोत्सव ठेव</option>
+                    <option>मासिक ठेव योजना</option>
+                    <option>सोनेतारण कर्ज</option>
+                    <option>बालविकास / आवर्त ठेव</option>
+                    <option>इतर कर्ज व सेवा</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label
+                  class="block text-xs font-bold text-slate-700 mb-1"
+                  data-mr="तुमचा संदेश"
+                  data-en="Message Details"
+                  >तुमचा संदेश</label
+                >
+                <textarea
+                  rows="3"
+                  placeholder="आपले प्रश्न येथे लिहा..."
+                  class="w-full bg-white border border-slate-300 rounded-xl px-4 py-2.5 text-xs font-semibold focus:ring-2 focus:ring-brand-500 focus:outline-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full bg-brand-600 hover:bg-brand-700 text-white font-extrabold py-3 rounded-xl transition shadow-md text-sm"
+                data-mr="चौकशी पाठवा"
+                data-en="Submit Enquiry"
+              >
+                चौकशी पाठवा
+              </button>
+            </form>
+
+            <div
+              id="formMsg"
+              class="hidden mt-3 p-3 bg-emerald-100 text-emerald-800 rounded-xl text-xs font-bold text-center"
+            >
+              <span
+                data-mr="धन्यवाद! तुमची चौकशी यशस्वीपणे नोंदवली गेली आहे."
+                data-en="Thank you! Your enquiry has been submitted successfully."
+                >धन्यवाद! तुमची चौकशी यशस्वीपणे नोंदवली गेली आहे.</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      class="bg-navy-900 text-slate-300 pt-12 pb-6 border-t border-slate-800"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-slate-800 text-xs"
+        >
+          <div class="space-y-3 md:col-span-1">
+            <div class="flex items-center gap-2">
+              <div
+                class="w-8 h-8 rounded-full festive-gradient flex items-center justify-center text-amber-300 font-black text-sm"
+              >
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <h4
+                class="font-extrabold text-white text-sm"
+                data-mr="बाजीराव पाटील नागरी पतसंस्था"
+                data-en="Bajirao Patil Credit Society"
+              >
+                बाजीराव पाटील नागरी पतसंस्था
+              </h4>
+            </div>
+            <p
+              class="text-slate-400 leading-relaxed"
+              data-mr="रजि. नं.: एम.यू.एम./डब्ल्यू.एन./आर.एस.आर./सी.आर./८९९८/२००३-२००४"
+              data-en="Reg No: MUM/WN/RSR/CR/8998/2003-2004"
+            >
+              रजि. नं.: एम.यू.एम./डब्ल्यू.एन./आर.एस.आर./सी.आर./८९९८/२००३-२००४
+            </p>
+            <p
+              class="text-slate-400"
+              data-mr="प्रशासकीय कार्यालय: शिवनेरी सह. गृह. संस्था, विक्रोळी (प.), मुंबई- ४०० ०७९."
+              data-en="Admin Office: Shivneri CHS, Vikhroli (W), Mumbai- 400079."
+            >
+              प्रशासकीय कार्यालय: शिवनेरी सह. गृह. संस्था, विक्रोळी (प.), मुंबई-
+              ४०० ०७९.
+            </p>
+          </div>
+
+          <div>
+            <h5
+              class="font-bold text-white uppercase text-[11px] tracking-wider mb-3"
+              data-mr="मुख्य दुवे"
+              data-en="Quick Links"
+            >
+              मुख्य दुवे
+            </h5>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#festive"
+                  class="hover:text-amber-400 transition"
+                  data-mr="विशेष ठेवी योजना"
+                  data-en="Festive Schemes"
+                  >विशेष ठेवी योजना</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#deposits"
+                  class="hover:text-amber-400 transition"
+                  data-mr="मुदत ठेव व्याजदर"
+                  data-en="FD Rate Chart"
+                  >मुदत ठेव व्याजदर</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#loans"
+                  class="hover:text-amber-400 transition"
+                  data-mr="सोनेतारण कर्ज"
+                  data-en="Gold Loans"
+                  >सोनेतारण कर्ज</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#calculator"
+                  class="hover:text-amber-400 transition"
+                  data-mr="ठेव कॅल्क्युलेटर"
+                  data-en="Deposit Calculator"
+                  >ठेव कॅल्क्युलेटर</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h5
+              class="font-bold text-white uppercase text-[11px] tracking-wider mb-3"
+              data-mr="शाखा विस्तार"
+              data-en="Branch Regions"
+            >
+              शाखा विस्तार
+            </h5>
+            <ul class="space-y-2 text-slate-400">
+              <li
+                data-mr="• मुंबई शाखा (विक्रोळी, घाटकोपर, मस्जिद बंदर)"
+                data-en="• Mumbai (Vikhroli, Ghatkopar, Masjid Bunder)"
+              >
+                • मुंबई शाखा (विक्रोळी, घाटकोपर, मस्जिद बंदर)
+              </li>
+              <li
+                data-mr="• ठाणे व नवी मुंबई (कळवा, वाशी)"
+                data-en="• Thane & Navi Mumbai (Kalwa, Vashi)"
+              >
+                • ठाणे व नवी मुंबई (कळवा, वाशी)
+              </li>
+              <li
+                data-mr="• सांगली (शेडगेवाडी, ३२ शिराळा, सागाव, कासेगाव)"
+                data-en="• Sangli (Shedgewadi, 32 Shirala, Sagaon, Kasegaon)"
+              >
+                • सांगली (शेडगेवाडी, ३२ शिराळा, सागाव, कासेगाव)
+              </li>
+              <li
+                data-mr="• कोल्हापूर (मलकापूर, बांबवडे)"
+                data-en="• Kolhapur (Malkapur, Bambavde)"
+              >
+                • कोल्हापूर (मलकापूर, बांबवडे)
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h5
+              class="font-bold text-white uppercase text-[11px] tracking-wider mb-3"
+              data-mr="संपर्क फोन"
+              data-en="Direct Contact"
+            >
+              संपर्क फोन
+            </h5>
+            <p class="text-amber-400 font-bold text-sm">
+              9271204673 / 9271204675
+            </p>
+            <p
+              class="text-slate-400 mt-2"
+              data-mr="कार्यालयीन वेळ: स. १०.०० ते सायं. ६.००"
+              data-en="Office Hours: 10:00 AM to 6:00 PM"
+            >
+              कार्यालयीन वेळ: स. १०.०० ते सायं. ६.००
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="pt-6 flex flex-col sm:flex-row justify-between items-center text-slate-500 text-[11px] gap-2"
+        >
+          <p
+            data-mr="© २०२६ बाजीराव पाटील नागरी सहकारी पतसंस्था मर्या., मुंबई. सर्व हक्क सुरक्षित."
+            data-en="© 2026 Bajirao Patil Nagari Sahakari Pat-Sanstha Ltd., Mumbai. All rights reserved."
+          >
+            © २०२६ बाजीराव पाटील नागरी सहकारी पतसंस्था मर्या., मुंबई. सर्व हक्क
+            सुरक्षित.
+          </p>
+          <p
+            data-mr="डिजिटल पोर्टल - विश्वास व सुरक्षिततेची २३ वर्षे."
+            data-en="Digital Portal - 23 Years of Trust & Security."
+          >
+            डिजिटल पोर्टल - विश्वास व सुरक्षिततेची २३ वर्षे.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Staff / Admin Modal Preview -->
+    <div
+      id="adminModal"
+      class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div class="bg-white w-full max-w-md rounded-3xl p-6 shadow-2xl relative">
+        <button
+          onclick="closeModal('adminModal')"
+          class="absolute top-4 right-4 text-slate-400 hover:text-slate-800 text-xl"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="text-center space-y-2 mb-6">
+          <div
+            class="w-12 h-12 rounded-full bg-navy-900 text-amber-400 flex items-center justify-center text-xl mx-auto font-bold"
+          >
+            <i class="fa-solid fa-lock"></i>
+          </div>
+          <h3
+            class="text-xl font-bold text-navy-900"
+            data-mr="कर्मचारी पोर्टल लॉगिन"
+            data-en="Staff Portal Login"
+          >
+            कर्मचारी पोर्टल लॉगिन
+          </h3>
+          <p
+            class="text-xs text-slate-500"
+            data-mr="फक्त पतसंस्थेच्या अधिकृत कर्मचाऱ्यांसाठी"
+            data-en="Authorized Personnel Only"
+          >
+            फक्त पतसंस्थेच्या अधिकृत कर्मचाऱ्यांसाठी
+          </p>
+        </div>
+
+        <form
+          onsubmit="
+            event.preventDefault();
+            alert(
+              currentLang === 'mr'
+                ? 'लॉगिन सिस्टीम प्रात्यक्षिक कार्यपद्धतीत आहे.'
+                : 'Login system in demo mode.',
+            );
+            closeModal('adminModal');
+          "
+          class="space-y-4"
+        >
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 mb-1"
+              data-mr="यूझर आयडी"
+              data-en="User ID"
+              >यूझर आयडी</label
+            >
+            <input
+              type="text"
+              required
+              placeholder="Staff ID"
+              class="w-full border border-slate-300 rounded-xl px-4 py-2 text-xs font-semibold"
+            />
+          </div>
+          <div>
+            <label
+              class="block text-xs font-bold text-slate-700 mb-1"
+              data-mr="पासवर्ड"
+              data-en="Password"
+              >पासवर्ड</label
+            >
+            <input
+              type="password"
+              required
+              placeholder="••••••••"
+              class="w-full border border-slate-300 rounded-xl px-4 py-2 text-xs font-semibold"
+            />
+          </div>
+          <button
+            type="submit"
+            class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-2.5 rounded-xl text-xs transition"
+            data-mr="लॉगिन करा"
+            data-en="Sign In"
+          >
+            लॉगिन करा
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- JavaScript for Language Switcher, Calculator, Filters & Modals -->
+    <script>
+      let currentLang = "mr"; // Default Marathi
+
+      // Language Toggle Function
+      function toggleLanguage() {
+        currentLang = currentLang === "mr" ? "en" : "mr";
+        document.getElementById("langLabel").innerText =
+          currentLang === "mr" ? "English" : "मराठी";
+
+        const elements = document.querySelectorAll("[data-mr]");
+        elements.forEach((el) => {
+          const text = el.getAttribute(`data-${currentLang}`);
+          if (text) {
+            el.innerText = text;
+          }
+        });
+
+        // Update placeholders
+        const inputs = document.querySelectorAll("[placeholder]");
+        inputs.forEach((input) => {
+          if (currentLang === "en") {
+            if (input.id === "branchSearch")
+              input.placeholder = "Search branch or city...";
+          } else {
+            if (input.id === "branchSearch")
+              input.placeholder = "शाखा किंवा शहर शोधा...";
+          }
+        });
+      }
+
+      // Mobile Drawer Toggle
+      function toggleMobileMenu() {
+        const menu = document.getElementById("mobileMenu");
+        menu.classList.toggle("hidden");
+      }
+
+      // Modal Control
+      function openModal(id) {
+        document.getElementById(id).classList.remove("hidden");
+        document.getElementById(id).classList.add("flex");
+      }
+      function closeModal(id) {
+        document.getElementById(id).classList.add("hidden");
+        document.getElementById(id).classList.remove("flex");
+      }
+
+      // Preselect Enquiry Topic
+      function preselectTopic(topicName) {
+        const select = document.getElementById("enquirySubject");
+        for (let i = 0; i < select.options.length; i++) {
+          if (
+            select.options[i].text.includes(topicName) ||
+            topicName.includes(select.options[i].value)
+          ) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+
+      // Branch Live Search Filter
+      function filterBranches() {
+        const input = document
+          .getElementById("branchSearch")
+          .value.toLowerCase();
+        const cards = document.querySelectorAll(".branch-card");
+
+        cards.forEach((card) => {
+          const text = card.innerText.toLowerCase();
+          if (text.includes(input)) {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        });
+      }
+
+      // Calculator Rate Synchro & Compute
+      function updateCalcRate() {
+        const select = document.getElementById("calcTenure");
+        const val = parseFloat(select.value);
+        let rate = "10.00%";
+
+        if (val === 0.2) rate = "4.00%";
+        else if (val === 0.5) rate = "7.00%";
+        else if (val === 1.5) rate = "8.00%";
+        else if (val === 2.5) rate = "9.00%";
+        else if (val === 4.0) rate = "10.00%";
+        else if (val === 1.52) rate = "9.50%";
+        else if (val === 0.6) rate = "8.50%";
+
+        document.getElementById("calcRate").value = rate;
+        calculateDeposit();
+      }
+
+      function calculateDeposit() {
+        const amt =
+          parseFloat(document.getElementById("calcAmount").value) || 0;
+        const rateStr = document.getElementById("calcRate").value;
+        const rate = parseFloat(rateStr) || 10.0;
+        const tenureYears =
+          parseFloat(document.getElementById("calcTenure").value) || 1.0;
+
+        const interest = Math.round((amt * rate * tenureYears) / 100);
+        const total = amt + interest;
+
+        document.getElementById("resInterest").innerText =
+          "₹ " + interest.toLocaleString("en-IN");
+        document.getElementById("resTotal").innerText =
+          "₹ " + total.toLocaleString("en-IN");
+      }
+
+      // Form Handling Feedback
+      function handleFormSubmit(e) {
+        e.preventDefault();
+        const msg = document.getElementById("formMsg");
+        msg.classList.remove("hidden");
+        document.getElementById("enquiryForm").reset();
+        setTimeout(() => {
+          msg.classList.add("hidden");
+        }, 5000);
+      }
+
+      // Initialize Calculator on Page Load
+      window.onload = function () {
+        calculateDeposit();
+      };
+    </script>
+  </body>
+</html>
