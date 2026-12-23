@@ -1,0 +1,66 @@
+.deposit-checklist{padding-bottom:30px}
+.deposit-checklist .product-sub-heading{margin-bottom:20px}
+.deposit-prep-intro{position:relative;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;min-height:290px;padding:34px 40px;overflow:hidden;border-radius:20px;color:#fff;background:linear-gradient(115deg,#112c35,#1e5c54 68%,#297d6a);box-shadow:0 20px 50px #173a3823}
+.deposit-prep-intro:before,.deposit-prep-intro:after{position:absolute;border:1px solid #ffffff15;border-radius:50%;content:"";pointer-events:none}
+.deposit-prep-intro:before{width:430px;height:430px;right:-110px;top:-220px;box-shadow:0 0 0 30px #ffffff08,0 0 0 74px #ffffff05}
+.deposit-prep-intro:after{width:220px;height:220px;right:80px;bottom:-170px}
+.deposit-prep-copy{position:relative;z-index:2;max-width:560px}
+.deposit-prep-kicker{display:flex;align-items:center;gap:8px;color:#e9c779;font-size:9px;font-weight:850;letter-spacing:.16em}
+.deposit-prep-kicker:before{width:7px;height:7px;border-radius:50%;background:#e8c477;box-shadow:0 0 0 5px #e8c47724;content:""}
+.deposit-prep-copy h2{margin:13px 0 9px;color:#fff;font-size:clamp(28px,4vw,43px);line-height:1.05;letter-spacing:-.045em}
+.deposit-prep-copy>p{max-width:440px;margin:0;color:#d0dfd9;font-size:12px;line-height:1.8}
+.deposit-prep-stats{display:flex;align-items:center;gap:20px;margin-top:24px}
+.deposit-prep-stats>span{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:8px;color:#d5e0dc;font-size:9px}
+.deposit-prep-stats strong{grid-row:span 2;color:#fff;font-size:25px;line-height:1}
+.deposit-prep-stats i{height:28px;border-left:1px solid #ffffff30}
+.deposit-prep-art{position:relative;z-index:1;justify-self:center;display:grid;place-items:center;width:230px;height:230px}
+.deposit-prep-orbit{position:absolute;border:1px solid #f3d37d50;border-radius:50%;animation:deposit-orbit 22s linear infinite}
+.deposit-prep-orbit.orbit-outer{inset:5px;border-style:dashed}
+.deposit-prep-orbit.orbit-inner{inset:32px;border-color:#ffffff30;animation-duration:16s;animation-direction:reverse}
+.deposit-prep-core{position:relative;z-index:2;display:grid;place-items:center;width:104px;height:104px;border:1px solid #f3d37d8a;border-radius:30px;color:#f5d477;background:#ffffff10;box-shadow:0 0 0 12px #ffffff08,0 15px 40px #071d2438;transform:rotate(-8deg)}
+.deposit-prep-float{position:absolute;z-index:3;display:grid;place-items:center;width:40px;height:40px;border:1px solid #ffffff80;border-radius:13px;color:#214c47;background:#fff8e6;box-shadow:0 8px 20px #071d2430;animation:deposit-float 4s ease-in-out infinite}
+.deposit-prep-float.float-one{top:22px;left:34px}
+.deposit-prep-float.float-two{right:13px;top:88px;color:#fff;background:#cf9d3e;animation-delay:-1.3s}
+.deposit-prep-float.float-three{bottom:15px;left:73px;color:#fff;background:#327b65;animation-delay:-2.4s}
+.deposit-prep-steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 28px}
+.deposit-prep-steps:before{position:absolute;top:29px;left:14%;right:14%;height:1px;background:linear-gradient(90deg,#d9ba75,#a9c5b3,#d9ba75);content:""}
+.deposit-prep-steps article{position:relative;z-index:1;display:flex;align-items:center;gap:12px;min-height:82px;padding:14px;border:1px solid #e6e9e4;border-radius:12px;background:#fff;box-shadow:0 8px 22px #172c3b08;transition:transform .22s,border-color .22s,box-shadow .22s}
+.deposit-prep-steps article:hover{transform:translateY(-4px);border-color:#d6bd80;box-shadow:0 14px 28px #172c3b13}
+.deposit-step-icon{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border:1px solid #dfe9dd;border-radius:12px;color:#2c7058;background:#edf4e9}
+.deposit-prep-steps article:nth-child(2) .deposit-step-icon{color:#aa6b23;background:#fbf2df}
+.deposit-prep-steps article:nth-child(3) .deposit-step-icon{color:#3e7180;background:#eaf3f4}
+.deposit-prep-steps article>div{display:grid;gap:3px}
+.deposit-prep-steps small{color:#a67a37;font-size:7px;font-weight:850;letter-spacing:.14em}
+.deposit-prep-steps strong{color:#243e45;font-size:11px}
+.deposit-prep-steps p{margin:0;color:#7a8988;font-size:9px;line-height:1.5}
+.deposit-requirements-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.deposit-requirement-panel{position:relative;padding:21px 20px 12px;overflow:hidden;border:1px solid #e2e8e4;border-radius:15px;background:#fff;box-shadow:0 12px 30px #172c3b09}
+.deposit-requirement-panel:before{position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#36775c,#e2c270);content:""}
+.documents-panel:before{background:linear-gradient(90deg,#c58031,#e8d59a,#6a9a82)}
+.deposit-requirement-heading{display:flex;align-items:center;gap:12px;padding:0 2px 15px;border-bottom:1px solid #edf0ec}
+.deposit-requirement-heading>span{display:grid;place-items:center;flex:0 0 43px;width:43px;height:43px;border-radius:13px;color:#28634d;background:#eaf2e9}
+.documents-panel .deposit-requirement-heading>span{color:#a85c25;background:#fff1df}
+.deposit-requirement-heading>div{flex:1}
+.deposit-requirement-heading small{color:#a07b43;font-size:7px;font-weight:850;letter-spacing:.14em}
+.deposit-requirement-heading h3{margin:3px 0 0;color:#203a43;font-size:16px}
+.deposit-requirement-heading>strong{align-self:flex-start;color:#e8ece8;font-size:30px;line-height:1}
+.deposit-checklist-items{display:grid}
+.deposit-checklist-items article{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr) 22px;align-items:center;gap:10px;min-height:78px;padding:12px 4px;border-bottom:1px solid #edf0ed;animation:deposit-item-in .45s both;animation-delay:calc(var(--item-index,0)*70ms)}
+.deposit-checklist-items article:last-child{border-bottom:0}
+.deposit-check-item-icon{display:grid;place-items:center;width:37px;height:37px;border:1px solid #e1ece1;border-radius:12px;color:#397455;background:#f1f6ef;transition:transform .22s,background .22s,color .22s}
+.documents-panel .deposit-check-item-icon{color:#ae6c2d;background:#fcf5e9;border-color:#f0e2c6}
+.deposit-checklist-items article:hover .deposit-check-item-icon{transform:rotate(-6deg) scale(1.08);color:#fff;background:#347257}
+.documents-panel .deposit-checklist-items article:hover .deposit-check-item-icon{background:#bd7734}
+.deposit-checklist-items p{margin:0;color:#53686b;font-size:10px;line-height:1.65}
+.deposit-checklist-items article>small{color:#b4c0b8;font-size:8px;font-weight:800;text-align:right}
+.deposit-checklist-footer{display:flex;align-items:center;gap:12px;margin-top:16px;padding:15px 17px;border:1px solid #e5dfc8;border-radius:12px;background:linear-gradient(110deg,#fffaf0,#f1f5ec)}
+.deposit-checklist-footer>span{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:50%;color:#9a672a;background:#f2e7cb}
+.deposit-checklist-footer p{flex:1;margin:0;color:#64736c;font-size:10px;line-height:1.6}
+.deposit-checklist-footer a{display:flex;align-items:center;gap:6px;color:#a45b20;font-size:9px;font-weight:800;white-space:nowrap}
+@keyframes deposit-orbit{to{transform:rotate(360deg)}}
+@keyframes deposit-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(5deg)}}
+@keyframes deposit-item-in{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.deposit-prep-intro{grid-template-columns:1fr;min-height:0;padding:27px 24px}.deposit-prep-art{position:absolute;right:-38px;top:28px;width:180px;height:180px;opacity:.32}.deposit-prep-core{width:82px;height:82px}.deposit-prep-core svg{width:47px}.deposit-prep-steps{grid-template-columns:1fr}.deposit-prep-steps:before{top:22px;bottom:22px;left:33px;right:auto;width:1px;height:auto}.deposit-prep-steps article{min-height:70px}.deposit-requirements-grid{grid-template-columns:1fr}}
+@media(max-width:500px){.deposit-prep-intro{padding:24px 19px}.deposit-prep-copy h2{max-width:290px;font-size:30px}.deposit-prep-copy>p{max-width:280px}.deposit-prep-stats{gap:12px}.deposit-prep-stats>span{font-size:8px}.deposit-prep-stats strong{font-size:22px}.deposit-prep-art{right:-70px}.deposit-requirement-panel{padding:18px 14px 9px}.deposit-checklist-items article{grid-template-columns:36px minmax(0,1fr) 18px;gap:8px}.deposit-checklist-items p{font-size:9px}.deposit-checklist-footer{align-items:flex-start;flex-wrap:wrap}.deposit-checklist-footer p{flex-basis:calc(100% - 55px)}.deposit-checklist-footer a{margin-left:50px}}
+@media(prefers-reduced-motion:reduce){.deposit-prep-orbit,.deposit-prep-float,.deposit-checklist-items article{animation:none!important}.deposit-prep-steps article,.deposit-check-item-icon{transition:none}}
+.account-info-card{position:relative;overflow:hidden;min-height:330px;padding:25px 26px 22px;border-radius:18px;background:linear-gradient(145deg,#fff 55%,var(--account-tint));box-shadow:0 12px 30px #173a4210;animation:account-card-in .5s both;animation-delay:calc(var(--card-order,0)*90ms)}.account-info-card:before{position:absolute;content:"";width:170px;height:170px;right:-82px;top:-95px;border:1px solid color-mix(in srgb,var(--account-accent) 22%,transparent);border-radius:50%;box-shadow:0 0 0 22px color-mix(in srgb,var(--account-accent) 5%,transparent),0 0 0 44px color-mix(in srgb,var(--account-accent) 4%,transparent)}.account-tone-0{--account-accent:#28776d;--account-tint:#edf7f2;--card-order:0}.account-tone-1{--account-accent:#aa6d24;--account-tint:#fbf4e8;--card-order:1}.account-card-top{position:relative;display:flex;align-items:center;gap:12px}.account-card-icon{display:grid;place-items:center;width:48px;height:48px;border:1px solid color-mix(in srgb,var(--account-accent) 18%,white);border-radius:15px;color:var(--account-accent);background:color-mix(in srgb,var(--account-accent) 9%,white)}.account-card-top .product-info-badge{margin-left:auto}.account-card-top>small{position:absolute;right:0;top:57px;color:#98a5a3;font-size:8px;font-weight:850;letter-spacing:.12em}.account-info-card h2{margin-top:24px;font-size:23px}.account-info-card>p{max-width:500px;font-size:13px;line-height:1.8}.account-info-card .product-fact{margin-top:20px;padding:14px 15px;border:1px solid color-mix(in srgb,var(--account-accent) 11%,white);border-radius:12px;background:#ffffffa8}.account-info-card .product-fact strong{color:var(--account-accent)}.account-info-card ul{gap:11px;margin-top:19px}.account-info-card li{font-size:12px}.account-info-card li svg{color:var(--account-accent)}@keyframes account-card-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(max-width:680px){.account-info-card{min-height:0;padding:20px}.account-card-top .product-info-badge{font-size:8px}}@media(prefers-reduced-motion:reduce){.account-info-card{animation:none}}

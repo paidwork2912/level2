@@ -42,20 +42,45 @@ export const values = [
   { icon: "HeartHandshake", label: "Our values", title: "People at the centre", detail: "We value trust, mutual support, responsibility and a strong connection to the communities we serve." },
 ];
 
-// These profiles are placeholders until approved current office-holder details are supplied.
 export const directors = [
-  { name: "Director Name 01", role: "Chairperson", initials: "D1", tone: "saffron" },
-  { name: "Director Name 02", role: "Vice Chairperson", initials: "D2", tone: "blue" },
-  { name: "Director Name 03", role: "Director", initials: "D3", tone: "rose" },
-  { name: "Director Name 04", role: "Director", initials: "D4", tone: "green" },
-  { name: "Director Name 05", role: "Director", initials: "D5", tone: "gold" },
-  { name: "Director Name 06", role: "Director", initials: "D6", tone: "slate" },
+  { name: "Ranjana Bajirao Patil", nameMr: "श्रीमती रंजना बाजीराव पाटील", role: "Chairperson", roleMr: "अध्यक्षा", category: "office", photo: "ranjana-bajirao-patil" },
+  { name: "Vitthal Gaikwad", nameMr: "श्री. विठ्ठल गायकवाड", role: "Vice Chairperson", roleMr: "उपाध्यक्ष", category: "office", photo: "vitthal-gaikwad" },
+  { name: "Tukaram Patil", nameMr: "श्री. तुकाराम पाटील", role: "Committee Member", roleMr: "व्य. स. सदस्य", category: "office", photo: "tukaram-patil" },
+  { name: "Laxman Patil", nameMr: "श्री. लक्ष्मण पाटील", role: "Director", roleMr: "संचालक", category: "director", photo: "laxman-patil" },
+  { name: "Pandurang Imde", nameMr: "श्री. पांडुरंग इमडे", role: "Director", roleMr: "संचालक", category: "director", photo: "pandurang-imde" },
+  { name: "Pravin Shiralkar", nameMr: "श्री. प्रविण शिराळकर", role: "Director", roleMr: "संचालक", category: "director", photo: "pravin-shiralkar" },
+  { name: "Sampat Patil", nameMr: "श्री. संपत पाटील", role: "Director", roleMr: "संचालक", category: "director", photo: "sampat-patil" },
+  { name: "Maruti Patil", nameMr: "श्री. मारुती पाटील", role: "Director", roleMr: "संचालक", category: "director", photo: "maruti-patil" },
+  { name: "Satish Bangar", nameMr: "श्री. सतीश बांगर", role: "Director", roleMr: "संचालक", category: "director", photo: "satish-bangar" },
+  { name: "Suchita Gade", nameMr: "सौ. सुचिता गाडे", role: "Director", roleMr: "संचालिका", category: "director", photo: "suchita-gade" },
+  { name: "Shweta Patil", nameMr: "सौ. श्वेता पाटील", role: "Director", roleMr: "संचालिका", category: "director", photo: "shweta-patil" },
+  { name: "Ramchandra Patil", nameMr: "श्री. रामचंद्र पाटील", role: "Expert Director", roleMr: "तज्ञ संचालक", category: "director", photo: "ramchandra-patil" },
+  { name: "Bhagwan Patil", nameMr: "श्री. भगवान पाटील", role: "Expert Director", roleMr: "तज्ञ संचालक", category: "director", photo: "bhagwan-patil" },
+  { name: "Mahadev Sawant", nameMr: "श्री. महादेव सावंत", role: "Member", roleMr: "सभासद", category: "director", photo: "mahadev-sawant" },
+  { name: "Dilip Patil Sir", nameMr: "श्री. दिलीप पाटील सर", role: "Former Gram Panchayat Head", roleMr: "माजी ग्रामपंचायत प्रमुख", category: "director", photo: "dilip-patil" },
+  { name: "Ramdas Hilinge", nameMr: "श्री. रामदास हिलिंगे", role: "Advisor", roleMr: "मार्गदर्शक", category: "director", photo: "ramdas-hilinge" },
 ];
 
 export const managers = [
-  { name: "Management Name 01", role: "Chief Executive Officer", initials: "M1" },
-  { name: "Management Name 02", role: "General Manager", initials: "M2" },
-  { name: "Management Name 03", role: "Operations Manager", initials: "M3" },
+  { name: "Balasaheb Pawar", nameMr: "बाळासाहेब पवार", role: "Chief Executive Officer", roleMr: "मुख्य कार्यकारी अधिकारी", photo: "balasaheb-pawar" },
+  { name: "Dilip Patil", nameMr: "दिलीप पाटील", role: "General Manager", roleMr: "मुख्य व्यवस्थापक", photo: "dilip-patil" },
+  { name: "R. B. Patil", nameMr: "आर. बी. पाटील", role: "Rural Development Officer", roleMr: "ग्रामीण प्र. अधिकारी", photo: "r-b-patil" },
+  { name: "Sunil Patil", nameMr: "सुनील पाटील", role: "Divisional Officer, Mumbai", roleMr: "विभागीय अधिकारी मुंबई", photo: "sunil-patil" },
+  { name: "Pramod Patil", nameMr: "प्रमोद पाटील", role: "Divisional Officer, Sangli", roleMr: "विभागीय अधिकारी सांगली", photo: "pramod-patil" },
+  { name: "Prakash Patil", nameMr: "प्रकाश पाटील", role: "Chief Recovery Officer", roleMr: "मुख्य वसुली अधिकारी", photo: "prakash-patil" },
+  { name: "Sanjay Indulkar", nameMr: "संजय इंदुलकर", role: "Computer Department Head", roleMr: "संगणक विभाग प्रमुख", photo: "sanjay-Indulkar" },
+  { name: "Jayaram Khavale", nameMr: "जयाराम खवाले", role: "Branch Manager (Masjid Bunder)", roleMr: "शाखा व्यवस्थापक (मस्जिद बंदर)", photo: "jayaram-khavale" },
+  { name: "Bhau Patil", nameMr: "भाऊ पाटील", role: "Branch Manager (Malkapur)", roleMr: "शाखा व्यवस्थापक (मलकापूर)", photo: "bhau-patil" },
+  { name: "Sachin Patil", nameMr: "सचिन पाटील", role: "Branch Manager (Vashi)", roleMr: "शाखा व्यवस्थापक (वाशी)", photo: "sachin-patil" },
+  { name: "Shivaji Patil", nameMr: "शिवाजी पाटील", role: "Senior Officer", roleMr: "वरिष्ठ अधिकारी", photo: "shivaji-patil" },
+  { name: "Sudhir Kumbhar", nameMr: "सुधीर कुंभार", role: "Branch Manager (Bambavade)", roleMr: "शाखा व्यवस्थापक (बांबवडे)", photo: "sudhir-kumbar" },
+  { name: "Ajay Patil", nameMr: "अजय पाटील", role: "Branch Manager (Kalwa)", roleMr: "शाखा व्यवस्थापक (कळवा)", photo: "ajay-patil" },
+  { name: "Prakash Mali", nameMr: "प्रकाश माळी", role: "Branch Manager (Ghatkopar)", roleMr: "शाखा व्यवस्थापक (घाटकोपर)", photo: "prakash-mali" },
+  { name: "Nilesh Shinde", nameMr: "निलेश शिंदे", role: "Branch Manager (Vikhroli)", roleMr: "शाखा व्यवस्थापक (विक्रोळी)", photo: "nilesh-shinde" },
+  { name: "Nilesh Patil", nameMr: "निलेश पाटील", role: "Branch Manager (Shedgewadi)", roleMr: "शाखा व्यवस्थापक (शेडगेवाडी)", photo: "nilesh-patil" },
+  { name: "Dilip Chavhankar", nameMr: "दिलीप चव्हाणकर", role: "Branch Manager (Sagaon)", roleMr: "शाखा व्यवस्थापक (सागांव)", photo: "dilip-chavhankar" },
+  { name: "Shantaram Shirale", nameMr: "शांताराम शिराळे", role: "Branch Manager (32 Shirala)", roleMr: "शाखा व्यवस्थापक (३२ शिराळा)", photo: "shantaram-shirale" },
+  { name: "Abaji Salunkhe", nameMr: "आबाजी साळुंखे", role: "Branch Manager (Shedgewadi)", roleMr: "शाखा व्यवस्थापक (शेडगेवाडी)", photo: "abaji-salunkhe" },
 ];
 
 export const achievements = [

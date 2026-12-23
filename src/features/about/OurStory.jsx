@@ -51,13 +51,26 @@ export default function OurStory() {
         <header className="our-story-journey-heading" data-story-reveal><div><span className="our-story-eyebrow"><i /> THE MEMBER FINANCIAL JOURNEY</span><h2>From first account<br /><em>to future plans.</em></h2></div><p>A member’s relationship with a cooperative financial institution can begin with a simple account, grow through regular saving and continue with guidance when a bigger financial step comes into view.</p></header>
         <div className="our-story-timeline">
           <span className="our-story-timeline-line" aria-hidden="true" />
-          {historyTimeline.map((event, index) => (
-            <article data-story-reveal className={`our-story-chapter${index % 2 ? " chapter-reverse" : ""}${index === 0 ? " chapter-emblem" : ""}`} key={event.year}>
-              <div className="our-story-date">{event.year}</div>
-              <span className="our-story-marker">{index === 0 ? <img src="/logo.png" alt="" /> : (() => { const Icon = chapterIcons[event.icon]; return <Icon size={17} />; })()}</span>
-              <div className="our-story-chapter-copy"><span>CHAPTER 0{index + 1}</span><h3>{event.title}</h3><p>{event.detail}</p></div>
-            </article>
-          ))}
+          {historyTimeline.map((event, index) => {
+            const Icon = chapterIcons[event.icon];
+            return (
+              <article
+                data-story-reveal
+                className={`our-story-chapter${index % 2 ? " chapter-reverse" : ""}${index === 0 ? " chapter-emblem" : ""}`}
+                key={event.year}
+              >
+                <div className="our-story-date">{event.year}</div>
+                <span className="our-story-marker">
+                  <Icon size={19} />
+                </span>
+                <div className="our-story-chapter-copy">
+                  <span>CHAPTER 0{index + 1}</span>
+                  <h3>{event.title}</h3>
+                  <p>{event.detail}</p>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </section>
 

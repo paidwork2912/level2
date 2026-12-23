@@ -40,12 +40,11 @@ export const navigation = [
     path: "/branches",
     children: [
       { label: "Branch directory", path: "/branches/directory" },
-      { label: "Head office", path: "/branches/head-office" },
+      { label: "Head office · Vikhroli", path: "/branches/vikhroli" },
       ...branches.map((branch) => ({
         label: branch.name,
         path: `/branches/${branchSlug(branch)}`,
       })),
-      { label: "Branch map", path: "/branches/map" },
     ],
   },
   {

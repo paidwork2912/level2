@@ -3,19 +3,19 @@ import { ExternalLink, MapPin } from "lucide-react";
 import { branchSlug } from "./data";
 import { TranslateTree, translate, useLanguage } from "../../i18n/LanguageContext";
 
-// Area-centre coordinates only: the current branch directory contains demo addresses.
+// Approximate area-centre coordinates; use branch addresses for exact directions.
 const areaCoordinates = {
-  andheri: { lat: 19.1197, lng: 72.8695 },
-  borivali: { lat: 19.2307, lng: 72.8567 },
-  dahisar: { lat: 19.2545, lng: 72.8649 },
-  malad: { lat: 19.186, lng: 72.848 },
-  kandivali: { lat: 19.205, lng: 72.869 },
-  thane: { lat: 19.197, lng: 72.972 },
-  bhiwandi: { lat: 19.296, lng: 73.063 },
-  vasai: { lat: 19.36, lng: 72.795 },
-  "navi-mumbai": { lat: 19.077, lng: 72.998 },
-  kurla: { lat: 19.0726, lng: 72.8845 },
-  ghatkopar: { lat: 19.079, lng: 72.908 },
+  vikhroli: { lat: 19.1111, lng: 72.9275 },
+  shedgewadi: { lat: 17.13, lng: 74.08 },
+  "ghatkopar-east": { lat: 19.0865, lng: 72.9094 },
+  "masjid-bunder": { lat: 18.9546, lng: 72.8388 },
+  malkapur: { lat: 16.99, lng: 73.94 },
+  vashi: { lat: 19.077, lng: 72.998 },
+  bambavade: { lat: 16.93, lng: 73.99 },
+  "kalwa-east": { lat: 19.194, lng: 72.999 },
+  kasegaon: { lat: 17.092, lng: 74.339 },
+  "32-shirala": { lat: 16.983, lng: 74.126 },
+  sagaon: { lat: 17.02, lng: 74.1 },
 };
 
 const mapKey = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
@@ -27,7 +27,6 @@ export default function GoogleBranchMap({ branches, active, onSelect }) {
   const markers = useRef(new Map());
   const infoWindow = useRef(null);
   const [mapState, setMapState] = useState(mapKey ? "loading" : "fallback");
-  const activeSlug = active ? branchSlug(active) : "";
 
   useEffect(() => {
     if (!mapKey || !mapElement.current) return undefined;
@@ -57,10 +56,12 @@ export default function GoogleBranchMap({ branches, active, onSelect }) {
         ],
       });
       infoWindow.current = new google.maps.InfoWindow();
+      const bounds = new google.maps.LatLngBounds();
       branches.forEach((branch) => {
         const slug = branchSlug(branch);
         const position = areaCoordinates[slug];
         if (!position) return;
+        bounds.extend(position);
         const marker = new google.maps.Marker({
           map: map.current,
           position,
@@ -76,8 +77,9 @@ export default function GoogleBranchMap({ branches, active, onSelect }) {
           },
         });
         marker.addListener("click", () => onSelect(branch));
-        markers.current.set(branch.code, marker);
+        markers.current.set(branch.slug, marker);
       });
+      map.current.fitBounds(bounds);
       setMapState("ready");
     };
     const fail = () => { if (!cancelled) setMapState("error"); };
@@ -98,11 +100,13 @@ export default function GoogleBranchMap({ branches, active, onSelect }) {
 
   useEffect(() => {
     if (mapState !== "ready" || !active) return;
-    const marker = markers.current.get(active.code);
+    const marker = markers.current.get(active.slug);
     if (!marker || !map.current) return;
     map.current.panTo(marker.getPosition());
     map.current.setZoom(13);
-    infoWindow.current?.setContent(`<div class="branch-map-info"><strong>${translate(active.name, language)}</strong><span>${translate(active.area, language)} · ${translate("Approximate area pin", language)}</span></div>`);
+    const activeName = language === "mr" ? active.nameMr : active.name;
+    const activeArea = language === "mr" ? active.areaMr : active.area;
+    infoWindow.current?.setContent(`<div class="branch-map-info"><strong>${activeName}</strong><span>${activeArea} · ${translate("Approximate area pin", language)}</span></div>`);
     infoWindow.current?.open({ map: map.current, anchor: marker });
   }, [active, language, mapState]);
 
@@ -113,9 +117,9 @@ export default function GoogleBranchMap({ branches, active, onSelect }) {
       {mapState === "loading" && <div className="google-map-status">Loading Google Maps…</div>}
       {mapState === "error" && <div className="google-map-status google-map-error">Google Maps could not load. Check the API key and Maps JavaScript API settings.</div>}
     </> : <>
-      <iframe className="google-branch-map google-branch-map-fallback" title={`Google Maps preview for ${active?.name || "Mumbai branches"}`} src={`https://maps.google.com/maps?q=${query}&z=11&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
+      <iframe className="google-branch-map google-branch-map-fallback" title={`Google Maps preview for ${active?.name || "branch locations"}`} src={`https://maps.google.com/maps?q=${query}&z=11&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
       <div className="google-map-status google-map-key-note"><MapPin size={14}/> Add a restricted Google Maps API key to display all 11 interactive pins.</div>
     </>}
-    {active && <a className="google-map-directions" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${active.map}, Maharashtra`)}`} target="_blank" rel="noreferrer">Directions to {active.name} <ExternalLink size={14}/></a>}
+    {active && <a className="google-map-directions" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(active.map)}`} target="_blank" rel="noreferrer">Directions to {language === "mr" ? active.nameMr : active.name} <ExternalLink size={14}/></a>}
   </div></TranslateTree>;
 }

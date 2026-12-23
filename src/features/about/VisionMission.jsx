@@ -5,18 +5,31 @@ import { values } from "./data";
 import { TranslateTree } from "../../i18n/LanguageContext";
 
 const panels = [
-  { index: "01", kind: "mission", color: "wine", item: values[1], icon: HandCoins, label: "SERVICE WITH INTEGRITY", more: "We aim to make financial services understandable and accessible, with members able to ask about requirements and current approved terms before choosing a product.", caption: "PURPOSE, PUT INTO PRACTICE", photo: "/mission-team.jpg", alt: "Business team discussing a financial plan", author: "Vitaly Gariev", source: "https://unsplash.com/photos/business-people-collaborating-in-a-modern-office-meeting-VRT8k7BJ7wk" },
-  { index: "02", kind: "vision", color: "saffron", item: values[0], icon: Eye, label: "A CLEARER FINANCIAL FUTURE", more: "Confidence grows when people can understand their options and plan with a trusted local cooperative institution beside them.", caption: "A FUTURE IN VIEW", photo: "/vision-savings.jpg", alt: "Hands holding a jar of savings", author: "Towfiqu barbhuiya", source: "https://unsplash.com/photos/a-woman-holding-a-jar-with-savings-written-on-it-yIIFNiEKkYI" },
-  { index: "03", kind: "values", color: "teal", item: values[2], icon: HeartHandshake, label: "PEOPLE AT THE CENTRE", more: "Trust, mutual support and responsibility shape how the society connects members with accounts, deposits, lending support and branch guidance.", caption: "GROWING TOGETHER", photo: "/values-finance.jpg", alt: "A couple reviewing household financial papers together", author: "Vitaly Gariev", source: "https://unsplash.com/photos/elderly-couple-reviewing-documents-at-home-hnRs_icKhCI" },
+  { index: "01", kind: "mission", color: "wine", item: values[1], icon: HandCoins, label: "SERVICE WITH INTEGRITY", more: "We aim to make financial services understandable and accessible, with members able to ask about requirements and current approved terms before choosing a product.", caption: "PURPOSE, PUT INTO PRACTICE" },
+  { index: "02", kind: "vision", color: "saffron", item: values[0], icon: Eye, label: "A CLEARER FINANCIAL FUTURE", more: "Confidence grows when people can understand their options and plan with a trusted local cooperative institution beside them.", caption: "A FUTURE IN VIEW" },
+  { index: "03", kind: "values", color: "teal", item: values[2], icon: HeartHandshake, label: "PEOPLE AT THE CENTRE", more: "Trust, mutual support and responsibility shape how the society connects members with accounts, deposits, lending support and branch guidance.", caption: "GROWING TOGETHER" },
 ];
 
 function PrincipleArtwork({ panel, Icon }) {
-  return <TranslateTree><figure className={`principle-artwork art-${panel.kind}`}>
-    <img src={panel.photo} alt={panel.alt} loading="lazy" />
-    <span className="principle-photo-wash" />
-    <span className="principle-art-icon"><Icon size={23} strokeWidth={1.6} /></span>
-    <figcaption><span>{panel.caption}</span><a href={panel.source} target="_blank" rel="noreferrer">Photo by {panel.author} · Unsplash</a></figcaption>
-  </figure></TranslateTree>;
+  return (
+    <figure
+      className={`principle-artwork art-${panel.kind}`}
+      aria-label={panel.caption}
+    >
+      <span className="principle-art-orbit orbit-outer" />
+      <span className="principle-art-orbit orbit-inner" />
+      <span className="principle-art-icon">
+        <Icon size={66} strokeWidth={1.35} />
+      </span>
+      <span className="principle-art-spark spark-one">
+        <Sparkles size={16} />
+      </span>
+      <span className="principle-art-spark spark-two">
+        <Landmark size={15} />
+      </span>
+      <figcaption>{panel.caption}</figcaption>
+    </figure>
+  );
 }
 
 export default function VisionMission() {

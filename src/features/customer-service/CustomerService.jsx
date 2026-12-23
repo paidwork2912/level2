@@ -286,7 +286,9 @@ export default function CustomerService({ section = "overview" }) {
                       </optgroup>
                       <optgroup label="Branches">
                         {branches.map((branch) => (
-                          <option key={branch.code}>{branch.name}</option>
+                          <option key={branch.slug}>
+                            {branch.nameMr} / {branch.name}
+                          </option>
                         ))}
                       </optgroup>
                     </select>

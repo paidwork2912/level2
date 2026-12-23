@@ -26,7 +26,7 @@ import {
   loanCharges,
   loanFaqs,
 } from "../../features/loans/data";
-import { headOffice, branches } from "../../features/branches/data";
+import { branches } from "../../features/branches/data";
 import { newsItems, downloads, vacancies } from "../../features/updates/data";
 import {
   serviceFaqs,
@@ -53,9 +53,12 @@ function getPage(path) {
   else if (path === "/about/vision-mission")
     rows = values.map((item) => `${item.label}: ${item.title}. ${item.detail}`);
   else if (path === "/about/board")
-    rows = directors.map((item) => `${item.name} · ${item.role}`);
+    rows = directors.map((item) => `${item.nameMr} (${item.name}) · ${item.roleMr} (${item.role})`);
   else if (path === "/about/management")
-    rows = managers.map((item) => `${item.name} · ${item.role}`);
+    rows = managers.map(
+      (item) =>
+        `${item.nameMr} (${item.name}) · ${item.roleMr} (${item.role})`,
+    );
   else if (path === "/about/milestones")
     rows = achievements.map((item) => `${item.value} · ${item.label}: ${item.detail}`);
   else if (path === "/about/at-a-glance")
@@ -105,16 +108,9 @@ function getPage(path) {
     rows = loanFaqs.map((item) => `${item.question} ${item.answer}`);
   else if (path === "/branches/directory")
     rows = branches.map(
-      (item) => `${item.name} · ${item.address} · ${item.phone}`,
+      (item) =>
+        `${item.name} (${item.nameMr}) · ${item.address} · ${item.addressMr} · ${item.phone.join(" / ")}`,
     );
-  else if (path === "/branches/head-office")
-    rows = [
-      headOffice.name,
-      headOffice.address,
-      `Phone: ${headOffice.phone.join(" / ")}`,
-      `Email: ${headOffice.email}`,
-      `Hours: ${headOffice.hours}`,
-    ];
   else if (path === "/branches/map")
     rows = branches.map((item) => `${item.name}: ${item.map}`);
   else if (path === "/news-downloads-careers/updates")

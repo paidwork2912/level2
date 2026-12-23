@@ -35,7 +35,7 @@ function ScrollToTop() {
 
 function RouteLoading() {
   const { language } = useLanguage();
-  return <main className="route-loading" aria-live="polite">{language === "mr" ? "पृष्ठ लोड होत आहे…" : "Loading page…"}</main>;
+  return <main className="route-loading" aria-live="polite"><span className="route-loading-mark"><img src="/logo.png" alt="" /></span><strong>{language === "mr" ? "पृष्ठ लोड होत आहे…" : "Preparing your page"}</strong><i aria-hidden="true" /></main>;
 }
 
 const page = (element) => (
@@ -46,17 +46,11 @@ const page = (element) => (
   </Suspense>
 );
 
-export default function App() {
-  const [introComplete, setIntroComplete] = useState(false);
-  const handleIntroComplete = useCallback(() => setIntroComplete(true), []);
-
+function AppRoutes({ introComplete }) {
+  const { pathname } = useLocation();
   return (
-    <LanguageProvider>
-      <BrowserRouter>
-        <ScrollToTop />
-        <BrandIntro onComplete={handleIntroComplete} />
-        <Header />
-        <Routes>
+    <div key={pathname} className="route-transition">
+    <Routes>
           <Route path="/" element={page(<Home introComplete={introComplete} />)} />
           <Route path="/about" element={<Navigate to="/about/story" replace />} />
           <Route path="/about-us" element={<Navigate to="/about/story" replace />} />
@@ -98,8 +92,7 @@ export default function App() {
           <Route path="/loans/rates-charges" element={page(<LoanSubpage />)} />
           <Route path="/loans/faqs" element={<Navigate to="/loans/products" replace />} />
           <Route path="/branches/directory" element={page(<Branches />)} />
-          <Route path="/branches/map" element={page(<TopicPage />)} />
-          <Route path="/branches/head-office" element={page(<BranchDetails headOffice />)} />
+          <Route path="/branches/head-office" element={<Navigate to="/branches/vikhroli" replace />} />
           <Route path="/branches/:slug" element={page(<BranchDetails />)} />
           <Route path="/news-downloads-careers/updates" element={page(<News section="updates" />)} />
           <Route path="/news-downloads-careers/downloads" element={page(<News section="downloads" />)} />
@@ -122,7 +115,22 @@ export default function App() {
             path="*"
             element={page(<Placeholder title="Page not found" />)}
           />
-        </Routes>
+    </Routes>
+    </div>
+  );
+}
+
+export default function App() {
+  const [introComplete, setIntroComplete] = useState(false);
+  const handleIntroComplete = useCallback(() => setIntroComplete(true), []);
+
+  return (
+    <LanguageProvider>
+      <BrowserRouter>
+        <ScrollToTop />
+        <BrandIntro onComplete={handleIntroComplete} />
+        <Header />
+        <AppRoutes introComplete={introComplete} />
         <Footer />
       </BrowserRouter>
     </LanguageProvider>

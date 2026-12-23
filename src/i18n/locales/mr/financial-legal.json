@@ -1,4 +1,5 @@
 {
+  "FINANCIAL & LEGAL INFORMATION": "आर्थिक आणि कायदेशीर माहिती",
   "Keyboard access": "कीबोर्डद्वारे वापर",
   "Audit & Governance": "लेखापरीक्षण व प्रशासन",
   "Use the keyboard to move between links, fields and interactive controls.": "दुवे, फॉर्म व परस्परसंवादी नियंत्रणांदरम्यान जाण्यासाठी कीबोर्ड वापरा.",
@@ -28,8 +29,26 @@
   "PDF · 2.1 MB": "PDF · २.१ MB",
   "PDF · 2.4 MB": "PDF · २.४ MB",
   "This sample policy describes the principles a published policy should explain; it is not a substitute for the society’s approved policy.": "प्रसिद्ध धोरणात असावीत अशी तत्त्वे या नमुन्यात आहेत; हे संस्थेच्या मंजूर धोरणाचा पर्याय नाही.",
+  "We respect the privacy of members and visitors. This sample policy describes the principles a published policy should explain; it is not a substitute for the society’s approved policy.": "आम्ही सभासद आणि अभ्यागतांच्या गोपनीयतेचा आदर करतो. प्रसिद्ध धोरणात असावीत अशी तत्त्वे या नमुन्यात आहेत; हे संस्थेच्या मंजूर धोरणाचा पर्याय नाही.",
+  "Do not follow payment or account links from unexpected messages; contact your branch using a known number.": "अनपेक्षित संदेशांतील पैसे भरण्याच्या किंवा खात्याच्या दुव्यांवर क्लिक करू नका; परिचित क्रमांकावर शाखेशी संपर्क साधा.",
   "Share feedback": "अभिप्राय द्या",
   "Third-party links are provided for convenience; their content and services are controlled by those providers.": "सोयीसाठी तृतीय-पक्ष दुवे दिले आहेत; त्यांची सामग्री व सेवा संबंधित प्रदात्यांच्या नियंत्रणात असतात.",
   "To provide accessible, transparent and dependable financial services with respect for every member.": "प्रत्येक सभासदाचा आदर राखून सुलभ, पारदर्शक आणि विश्वासार्ह आर्थिक सेवा देणे.",
-  "We aim to make financial services understandable and accessible, with members able to ask about requirements and current approved terms before choosing a product.": "आर्थिक सेवा समजण्यास सोप्या व सहज उपलब्ध ठेवणे, तसेच उत्पादन निवडण्यापूर्वी सभासदांना आवश्यकता व सध्याच्या मंजूर अटी विचारता याव्यात, हा आमचा प्रयत्न आहे."
+  "We aim to make financial services understandable and accessible, with members able to ask about requirements and current approved terms before choosing a product.": "आर्थिक सेवा समजण्यास सोप्या व सहज उपलब्ध ठेवणे, तसेच उत्पादन निवडण्यापूर्वी सभासदांना आवश्यकता व सध्याच्या मंजूर अटी विचारता याव्यात, हा आमचा प्रयत्न आहे.",
+  "YOUR DATA, YOUR TRUST": "तुमची माहिती, तुमचा विश्वास",
+  "ACCESS FOR EVERYONE": "प्रत्येकासाठी सुलभ प्रवेश",
+  "Stay informed. Stay protected.": "माहितीपूर्ण राहा. सुरक्षित राहा.",
+  "Clear terms. A more usable website.": "स्पष्ट अटी. अधिक सुलभ संकेतस्थळ.",
+  "Private by design": "गोपनीयतेला प्राधान्य",
+  "Protect your account": "तुमचे खाते सुरक्षित ठेवा",
+  "Understand the terms": "अटी समजून घ्या",
+  "Use the site your way": "तुमच्या सोयीने संकेतस्थळ वापरा",
+  "Need help using this website?": "हे संकेतस्थळ वापरण्यास मदत हवी आहे?",
+  "Tell us what would make the information easier to access.": "माहिती अधिक सुलभ करण्यासाठी काय मदत होईल ते आम्हाला सांगा.",
+  "Information we collect": "आम्ही गोळा करत असलेली माहिती",
+  "How information is used": "माहितीचा वापर",
+  "Protecting member information": "सभासदांची माहिती सुरक्षित ठेवणे",
+  "General information": "सामान्य माहिती",
+  "Request another format": "दुसऱ्या स्वरूपात माहिती मागवा",
+  "Send accessibility feedback": "सुलभतेबाबत अभिप्राय द्या"
 }
