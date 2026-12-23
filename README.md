@@ -24,3 +24,4 @@ If you configure a Google Maps key, copy `.env.example` to `.env.local` and set
 `VITE_GOOGLE_MAPS_API_KEY` there. Restrict the key to the required API and
 website origins. Local environment files are excluded from Git.
 # bajiraopatil-patsantha
+# level2
